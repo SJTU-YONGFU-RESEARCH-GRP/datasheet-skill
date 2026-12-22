@@ -1,7 +1,15 @@
 # ADS8588S — Power Supply & PCB Layout Guide
 
-> Extracted from [datasheet.pdf](./datasheet.pdf) (Sections 10–11, Figures 88–90). Component list mirrored in [bom.csv](./bom.csv).
+> Component list mirrored in [bom.csv](./bom.csv).
 
-![PSRR Across Frequency](./figures/figure_88.png)
-![Top Layer Layout](./figures/figure_89.png)
-![Bottom Layer Layout](./figures/figure_90.png)
+### Figure 88 — PSRR Across Frequency (With Decapacitor)
+
+![Figure 88](./figures/figure_88.png)
+
+### Figure 89 — Top Layer Layout
+
+![Figure 89](./figures/figure_89.png)
+
+### Figure 90 — Bottom Layer Layout
+
+![Figure 90](./figures/figure_90.png)

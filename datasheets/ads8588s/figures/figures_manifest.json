@@ -8,10 +8,10 @@
       "type": "block_diagram",
       "file": "figures/figure_00_simplified_block.png",
       "bbox_pdf_pt": [
-        265,
-        290,
-        585,
-        745
+        130.82244873046875,
+        493.1387939453125,
+        483.47637939453125,
+        712.708984375
       ],
       "dpi": 220
     },
@@ -1459,14 +1459,14 @@
       "id": "figure_functional_block",
       "label": "Functional Block Diagram",
       "title": "Functional Block Diagram",
-      "page": 2,
+      "page": 25,
       "type": "block_diagram",
       "file": "figures/figure_functional_block.png",
       "bbox_pdf_pt": [
-        36,
-        295,
-        576,
-        745
+        24.0,
+        284.2,
+        588.0,
+        746.0
       ],
       "dpi": 220
     },
@@ -1484,6 +1484,51 @@
         695
       ],
       "dpi": 220
+    },
+    {
+      "id": "figure_mechanical_outline",
+      "label": "Package Outline",
+      "title": "Package Mechanical Outline",
+      "page": 59,
+      "type": "mechanical",
+      "file": "figures/figure_mechanical_outline.png",
+      "bbox_pdf_pt": [
+        24,
+        24,
+        588,
+        768
+      ],
+      "dpi": 180
+    },
+    {
+      "id": "figure_land_pattern",
+      "label": "Example Board Layout",
+      "title": "Recommended PCB Land Pattern",
+      "page": 60,
+      "type": "mechanical",
+      "file": "figures/figure_land_pattern.png",
+      "bbox_pdf_pt": [
+        24,
+        24,
+        588,
+        768
+      ],
+      "dpi": 180
+    },
+    {
+      "id": "figure_stencil_design",
+      "label": "Example Stencil Design",
+      "title": "Example Stencil Design",
+      "page": 61,
+      "type": "mechanical",
+      "file": "figures/figure_stencil_design.png",
+      "bbox_pdf_pt": [
+        24,
+        24,
+        588,
+        768
+      ],
+      "dpi": 180
     }
   ],
   "numbered_count": 90

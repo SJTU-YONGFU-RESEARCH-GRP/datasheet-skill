@@ -1,25 +1,35 @@
 # ADS8588S — Engineering Summary
 
-> **Source:** [datasheet.pdf](./datasheet.pdf) (`SBAS642A`, Dec 2016 / Rev A Apr 2017, Production Data, Texas Instruments)
-> **Bundle:** [README.md](./README.md) · [datasheet.md](./datasheet.md) · [application.md](./application.md) · [functional.md](./functional.md) · [timing.md](./timing.md) · [layout.md](./layout.md) · [equations.md](./equations.md) · [specs.csv](./specs.csv) · [pins.csv](./pins.csv) · [package.csv](./package.csv) · [bom.csv](./bom.csv) · [modes.csv](./modes.csv) · [plot_stats.csv](./plot_stats.csv) · [design_rules.json](./design_rules.json) · [fidelity_report.json](./fidelity_report.json) · [plot_data/](./plot_data/)
-
-## Overview
-
-The **ADS8588S** is an 8-channel, simultaneous-sampling, 16-bit SAR ADC data acquisition (DAQ) system operating up to **200 kSPS per channel** from a single **5-V analog supply** (`AVDD = 4.75–5.25 V`, `DVDD = 2.3 V to AVDD`).
+> **Source:** [datasheet.pdf](./datasheet.pdf) (`SBAS642A`, Texas Instruments) | **Bundle:** [README.md](./README.md) · [datasheet.md](./datasheet.md)
 
 ## Headline Specifications
 
-| Parameter | Spec | Conditions / Notes |
-| --- | --- | --- |
-| Resolution / NMC | 16 bits | No missing codes |
-| Channels | 8 simultaneous | Single-ended (`AIN_nP` − `AIN_nGND`) |
-| Input Ranges | ±10 V / ±5 V | Pin-programmable (`RANGE`) |
-| Input Impedance | 1 MΩ (0.85–1.15 MΩ) | Independent of `fS` and range |
-| Max Throughput | 200 kSPS/ch | Zero-latency conversion |
-| DNL / INL (typ) | ±0.35 / ±0.45 LSB | Max ±0.5 / ±1.5 LSB |
-| SNR (typ, ±10 V) | 92.7 dB (No OS) / 96.4 dB (OSR=16) | THD −114 dB typ |
-| Offset / Gain Drift | ±0.3 ppm/°C typ (±3 max) / ±6 ppm/°C typ | External ref |
-| Internal Reference | 2.5 V ± 2.5 mV | 7.5 ppm/°C typ drift (`REFCAP` = 4.0 V) |
-| Temp Range / Package | −40°C to +125°C | 64-Pin LQFP (`PM`, 10 × 10 mm) |
+| Key | Value |
+| --- | --- |
+| `resolution_bits` | `16` |
+| `channels` | `8` |
+| `max_sample_rate_ksps` | `200` |
+| `input_ranges_v` | `['±10', '±5']` |
+| `input_impedance_mohm` | `1.0` |
+| `avdd_v` | `{'min': 4.75, 'nom': 5.0, 'max': 5.25}` |
+| `dvdd_v` | `{'min': 2.3, 'nom': 3.3, 'max': 'AVDD'}` |
+| `internal_vref_v` | `2.5` |
+| `dnl_typ_lsb` | `±0.35` |
+| `inl_typ_lsb` | `±0.45` |
+| `snr_osr16_10v_db` | `96.4` |
+| `thd_db` | `-114` |
+| `offset_drift_max_ppm_c` | `3` |
+| `gain_drift_typ_ppm_c` | `6` |
+| `esd_hbm_analog_v` | `7000` |
+| `temp_range_c` | `{'min': -40, 'max': 125}` |
+
+## Device Family Comparison
+
+| product | resolution_bits | channels | input_type | max_sample_rate_ksps | page |
+| --- | --- | --- | --- | --- | --- |
+| ADS8588S | 16 | 8 | single-ended | 200 | 4 |
+| ADS8586S | 16 | 6 | single-ended | 250 | 4 |
+| ADS8584S | 16 | 4 | single-ended | 330 | 4 |
+| ADS8578S | 14 | 8 | single-ended | 200 | 4 |
 
 ![Simplified Block Diagram](./figures/figure_00_simplified_block.png)
