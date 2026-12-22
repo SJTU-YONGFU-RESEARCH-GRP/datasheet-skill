@@ -1,0 +1,16 @@
+ref_pin_or_block,component_type,recommended_value,dielectric_or_part,quantity_rule,purpose,source_section,page
+"AVDD (pins 1, 37, 38, 48)",capacitor,1 µF,"X7R ceramic, 0603",1 per AVDD pin (4 total),Analog supply decoupling to AGND,11.1,52
+DVDD (pin 23),capacitor,1 µF,"X7R ceramic, 0603",1,Digital supply decoupling to AGND pin 26,11.1,52
+"REFCAPA/REFCAPB (pins 44, 45)",capacitor,10 µF,"X7R ceramic, 0603 (low ESR)",1 shared (pins shorted),Internal reference buffer decoupling to REFGND (no vias),11.1,52
+REFIN/REFOUT (pin 42),capacitor,10 µF,"X7R ceramic, 0603",1 (internal ref mode),Internal bandgap noise band-limiting cap to REFGND (no vias),11.1,52
+REFIN/REFOUT (pin 42),capacitor,100 nF,ceramic,1 per slave device,Bypass cap when sharing single reference across multiple ADCs,8.3.8.3,32
+REGCAP1 (pin 36),capacitor,1 µF,"X7R ceramic, 0603",1,Internal regulator 1 decoupling to AGND,11.1,52
+REGCAP2 (pin 39),capacitor,1 µF,"X7R ceramic, 0603",1,Internal regulator 2 decoupling to AGND,11.1,52
+AIN_nP / AIN_nGND (optional RC),resistor,4.3 kΩ,matched pair,2 per channel,Current limiting (±10 mA) and balanced RC anti-aliasing filter,9.2.1.2,48
+AIN_nP to AIN_nGND (optional RC),capacitor,5.6 nF,"C0G (NP0), 0603",1 per channel,Differential input low-pass filter (f_-3dB = 3.3 kHz),9.2.1.2,49
+External Ref (Fig. 86),ic,2.5 V,REF5025,1 (optional),Low-drift external precision reference,9.2.1.2,49
+External Ref VIN,capacitor,1 µF,ceramic,1,REF5025 input decoupling,9.2.1.2,49
+External Ref VOUT,resistor,0.220 Ω,series ESR,1,REF5025 output compensation with 10 µF,9.2.1.2,49
+External Ref VOUT,capacitor,10 µF,ceramic,1,REF5025 output decoupling,9.2.1.2,49
+External Ref RFILT,resistor,100 Ω,series,1,External reference broadband noise filter,9.2.1.2,49
+External Ref CFILT,capacitor,10 µF,ceramic,1,External reference noise filter cap to REFGND,9.2.1.2,49

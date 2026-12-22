@@ -1,0 +1,24 @@
+revision,from_version,to_version,page,change_summary
+A,Original (December 2016),Revision A (April 2017),1,Deleted ADS8586S and ADS8584S from document
+A,Original (December 2016),Revision A (April 2017),1,Changed document title
+A,Original (December 2016),Revision A (April 2017),1,Changed first two sentences of Description section
+A,Original (December 2016),Revision A (April 2017),1,"Changed Simplified Block Diagram figure: changed 2nd-order to 3rd-order and RANGE/SDI to RANGE in figure, added title"
+A,Original (December 2016),Revision A (April 2017),4,Changed Device Family Comparison Table to compare device family members
+A,Original (December 2016),Revision A (April 2017),6,Changed AGND to DGND in DVDD to DGND row of Absolute Maximum Ratings table
+A,Original (December 2016),Revision A (April 2017),8,Changed minimum specification from –96 to –64 in last row of external reference for EG parameter
+A,Original (December 2016),Revision A (April 2017),18,"Changed x-axis of DC Histogram of Codes (±10 V), DC Histogram of Codes (±5 V), and DNL for All Codes curves"
+A,Original (December 2016),Revision A (April 2017),19,Changed x-axis of INL vs All Codes (±10 V) and INL vs All Codes (±5 V) curves
+A,Original (December 2016),Revision A (April 2017),25,Changed second-order to third-order in first paragraph of Overview section
+A,Original (December 2016),Revision A (April 2017),25,Changed 2nd-order to 3rd-order and RANGE/SDI to RANGE in functional block diagram
+A,Original (December 2016),Revision A (April 2017),26,Changed 2nd-order to 3rd-order in Front-End Circuit Schematic for Each Analog Input Channel figure
+A,Original (December 2016),Revision A (April 2017),26,Changed multiple to two in first sentence of second paragraph of Analog Inputs section
+A,Original (December 2016),Revision A (April 2017),28,"Changed second to third in title and description of Third-Order, Low-Pass Filter (LPF) section"
+A,Original (December 2016),Revision A (April 2017),28,"Added Butterworth to LPF description in Third-Order, Low-Pass Filter (LPF) section"
+A,Original (December 2016),Revision A (April 2017),28,Changed second to third in titles of Third-Order LPF Magnitude Response and Third-Order LPF Phase Response figures
+A,Original (December 2016),Revision A (April 2017),33,Changed 16-Bit ADC Transfer Function (Twos Complement Binary Format) figure for more accurate representation
+A,Original (December 2016),Revision A (April 2017),42,Changed conversion to conversion results in first sentence of third paragraph in Serial Data Read section
+A,Original (December 2016),Revision A (April 2017),45,Changed x-axis of curves DC Histogram for OSR2 to DC Histogram for OSR64
+A,Original (December 2016),Revision A (April 2017),47,Changed 2nd-order to 3rd-order in 8-Channel DAQ for Power Automation Using the ADS8588S figure
+A,Original (December 2016),Revision A (April 2017),48,Changed 2nd-order to 3rd-order in Input RC Low-Pass Filter figure
+A,Original (December 2016),Revision A (April 2017),51,Deleted PSRR Across Frequency (Without Decapacitor) figure from Power Supply Recommendations section
+A,Original (December 2016),Revision A (April 2017),51,Changed PSRR Across Frequency (With Decapacitor) figure

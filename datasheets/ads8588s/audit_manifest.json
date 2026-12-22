@@ -1,0 +1,890 @@
+{
+  "source_pdf": "datasheet.pdf",
+  "page_count": 62,
+  "total_figure_captions": 101,
+  "total_table_headers": 6,
+  "pages_with_glyph_warnings": 33,
+  "total_glyph_warning_groups": 36,
+  "pages": [
+    {
+      "page": 1,
+      "char_count": 3324,
+      "image_count": 0,
+      "drawing_count": 345,
+      "figure_captions": [],
+      "table_headers": [],
+      "glyph_warnings": [
+        {
+          "type": "colon_ohm",
+          "count": 9
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "char_count": 6738,
+      "image_count": 0,
+      "drawing_count": 14,
+      "figure_captions": [],
+      "table_headers": [],
+      "glyph_warnings": []
+    },
+    {
+      "page": 3,
+      "char_count": 1161,
+      "image_count": 0,
+      "drawing_count": 5,
+      "figure_captions": [],
+      "table_headers": [],
+      "glyph_warnings": []
+    },
+    {
+      "page": 4,
+      "char_count": 1115,
+      "image_count": 0,
+      "drawing_count": 133,
+      "figure_captions": [],
+      "table_headers": [],
+      "glyph_warnings": []
+    },
+    {
+      "page": 5,
+      "char_count": 3970,
+      "image_count": 0,
+      "drawing_count": 389,
+      "figure_captions": [],
+      "table_headers": [],
+      "glyph_warnings": [
+        {
+          "type": "colon_ohm",
+          "count": 28
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "char_count": 3217,
+      "image_count": 0,
+      "drawing_count": 266,
+      "figure_captions": [],
+      "table_headers": [],
+      "glyph_warnings": []
+    },
+    {
+      "page": 7,
+      "char_count": 1428,
+      "image_count": 0,
+      "drawing_count": 180,
+      "figure_captions": [],
+      "table_headers": [],
+      "glyph_warnings": []
+    },
+    {
+      "page": 8,
+      "char_count": 2583,
+      "image_count": 0,
+      "drawing_count": 360,
+      "figure_captions": [],
+      "table_headers": [],
+      "glyph_warnings": []
+    },
+    {
+      "page": 9,
+      "char_count": 2869,
+      "image_count": 0,
+      "drawing_count": 405,
+      "figure_captions": [],
+      "table_headers": [],
+      "glyph_warnings": []
+    },
+    {
+      "page": 10,
+      "char_count": 2222,
+      "image_count": 0,
+      "drawing_count": 322,
+      "figure_captions": [],
+      "table_headers": [],
+      "glyph_warnings": []
+    },
+    {
+      "page": 11,
+      "char_count": 2301,
+      "image_count": 0,
+      "drawing_count": 237,
+      "figure_captions": [],
+      "table_headers": [],
+      "glyph_warnings": [
+        {
+          "type": "colon_ohm",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "char_count": 2880,
+      "image_count": 0,
+      "drawing_count": 373,
+      "figure_captions": [],
+      "table_headers": [],
+      "glyph_warnings": [
+        {
+          "type": "colon_ohm",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "char_count": 2548,
+      "image_count": 0,
+      "drawing_count": 279,
+      "figure_captions": [],
+      "table_headers": [],
+      "glyph_warnings": [
+        {
+          "type": "colon_ohm",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "char_count": 2790,
+      "image_count": 0,
+      "drawing_count": 321,
+      "figure_captions": [],
+      "table_headers": [],
+      "glyph_warnings": [
+        {
+          "type": "colon_ohm",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "char_count": 797,
+      "image_count": 0,
+      "drawing_count": 327,
+      "figure_captions": [
+        "Figure 1: CONVST Control Timing Diagram",
+        "Figure 2: Data Read Operation Timing Diagram",
+        "Figure 3: Parallel Data Read Operation, CS and RD Tied Together"
+      ],
+      "table_headers": [],
+      "glyph_warnings": [
+        {
+          "type": "colon_ohm",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "char_count": 956,
+      "image_count": 0,
+      "drawing_count": 495,
+      "figure_captions": [
+        "Figure 4: Parallel Data Read Operation, CS and RD Separate",
+        "Figure 5: Serial Data Read Operation Timing Diagram",
+        "Figure 6: Byte Mode Data Read Operation Timing Diagram"
+      ],
+      "table_headers": [],
+      "glyph_warnings": [
+        {
+          "type": "colon_ohm",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "char_count": 512,
+      "image_count": 0,
+      "drawing_count": 83,
+      "figure_captions": [
+        "Figure 7: Oversampling Mode Timing Diagram",
+        "Figure 8: Exit Standby Mode Timing Diagram",
+        "Figure 9: Exit Shutdown Mode Timing Diagram"
+      ],
+      "table_headers": [],
+      "glyph_warnings": []
+    },
+    {
+      "page": 18,
+      "char_count": 1354,
+      "image_count": 0,
+      "drawing_count": 308,
+      "figure_captions": [
+        "Figure 10: Analog Input Current vs Input Voltage Over",
+        "Figure 11: Analog Input Current vs Input Voltage Over",
+        "Figure 12: Input Impedance vs Temperature",
+        "Figure 13: DC Histogram of Codes (±10 V)",
+        "Figure 14: DC Histogram of Codes (±5 V)",
+        "Figure 15: DNL for All Codes"
+      ],
+      "table_headers": [],
+      "glyph_warnings": [
+        {
+          "type": "q_degC",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "char_count": 1263,
+      "image_count": 0,
+      "drawing_count": 240,
+      "figure_captions": [
+        "Figure 16: DNL vs Temperature",
+        "Figure 17: INL vs All Codes (±10 V)",
+        "Figure 18: INL vs All Codes (±5 V)",
+        "Figure 19: INL vs Temperature (±10 V)",
+        "Figure 20: INL vs Temperature (±5 V)",
+        "Figure 21: Offset Error vs Temperature"
+      ],
+      "table_headers": [],
+      "glyph_warnings": [
+        {
+          "type": "q_degC",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "char_count": 1566,
+      "image_count": 0,
+      "drawing_count": 328,
+      "figure_captions": [
+        "Figure 22: Offset Drift Histogram Distribution (±10 V)",
+        "Figure 23: Offset Error Across Channels vs Temperature",
+        "Figure 24: Offset Drift Histogram Distribution (±5 V)",
+        "Figure 25: Offset Error Across Channels vs Temperature",
+        "Figure 26: Gain Error vs Temperature",
+        "Figure 27: Gain Error Drift Histogram Distribution (±10 V)"
+      ],
+      "table_headers": [],
+      "glyph_warnings": [
+        {
+          "type": "q_degC",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "char_count": 1639,
+      "image_count": 0,
+      "drawing_count": 210,
+      "figure_captions": [
+        "Figure 28: Gain Error Across Channels vs Temperature",
+        "Figure 29: Gain Error Drift Histogram Distribution (±5 V)",
+        "Figure 30: Gain Error Across Channels vs Temperature",
+        "Figure 31: Gain Error as a Function of External Source",
+        "Figure 32: Typical FFT Plot (±10 V)",
+        "Figure 33: Typical FFT Plot (±5 V)"
+      ],
+      "table_headers": [],
+      "glyph_warnings": [
+        {
+          "type": "q_degC",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "char_count": 1539,
+      "image_count": 0,
+      "drawing_count": 299,
+      "figure_captions": [
+        "Figure 34: Typical FFT Plot for OSR 16x (±10 V)",
+        "Figure 35: Typical FFT Plot for OSR 16x (±5 V)",
+        "Figure 36: SNR vs Input Frequency for Different Input",
+        "Figure 37: SNR vs Temperature for Different Input Ranges",
+        "Figure 38: SNR vs Input Frequency for Different OSR",
+        "Figure 39: SNR vs Input Frequency for Different OSR"
+      ],
+      "table_headers": [],
+      "glyph_warnings": [
+        {
+          "type": "q_degC",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "char_count": 1600,
+      "image_count": 0,
+      "drawing_count": 388,
+      "figure_captions": [
+        "Figure 40: SINAD vs Input Frequency for Different Input",
+        "Figure 41: SINAD vs Temperature for Different Input Ranges",
+        "Figure 42: THD vs Input Frequency for Different Input",
+        "Figure 43: THD vs Temperature for Different Input Ranges",
+        "Figure 44: THD vs Input Frequency for Different Source",
+        "Figure 45: THD vs Input Frequency for Different Source"
+      ],
+      "table_headers": [],
+      "glyph_warnings": [
+        {
+          "type": "colon_ohm",
+          "count": 22
+        },
+        {
+          "type": "q_degC",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "char_count": 1395,
+      "image_count": 0,
+      "drawing_count": 311,
+      "figure_captions": [
+        "Figure 46: Isolation Crosstalk vs Noise Frequency",
+        "Figure 47: Isolation Crosstalk vs Noise Frequency",
+        "Figure 48: Analog Supply Current (Operational) vs",
+        "Figure 49: Analog Supply Current (Static) vs Temperature",
+        "Figure 50: Analog Supply Current vs Temperature",
+        "Figure 51: Analog Supply Current vs Temperature"
+      ],
+      "table_headers": [],
+      "glyph_warnings": [
+        {
+          "type": "q_degC",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "char_count": 2644,
+      "image_count": 0,
+      "drawing_count": 440,
+      "figure_captions": [],
+      "table_headers": [],
+      "glyph_warnings": [
+        {
+          "type": "colon_ohm",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "char_count": 3500,
+      "image_count": 0,
+      "drawing_count": 42,
+      "figure_captions": [
+        "Figure 52: Front-End Circuit Schematic for Each Analog Input Channel"
+      ],
+      "table_headers": [],
+      "glyph_warnings": [
+        {
+          "type": "colon_ohm",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "char_count": 2450,
+      "image_count": 0,
+      "drawing_count": 66,
+      "figure_captions": [
+        "Figure 53: I-V Curve for an Input Clamp Protection Circuit (AVDD = 5 V)",
+        "Figure 54: shows that a small series resistor placed in series with the analog inputs is an effective way to limit the",
+        "Figure 54: Matching Input Resistors on the Analog Inputs of Devices"
+      ],
+      "table_headers": [],
+      "glyph_warnings": []
+    },
+    {
+      "page": 28,
+      "char_count": 2583,
+      "image_count": 0,
+      "drawing_count": 341,
+      "figure_captions": [
+        "Figure 55: and Figure 56, respectively, show the magnitude and phase response of the analog antialiasing filter.",
+        "Figure 55: Third-Order LPF Magnitude Response",
+        "Figure 56: Third-Order LPF Phase Response"
+      ],
+      "table_headers": [
+        "Table 1: Oversampling Bit Decoding"
+      ],
+      "glyph_warnings": [
+        {
+          "type": "colon_ohm",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "char_count": 3052,
+      "image_count": 0,
+      "drawing_count": 67,
+      "figure_captions": [
+        "Figure 57: Device Connections for Using an Internal 2.5-V Reference"
+      ],
+      "table_headers": [],
+      "glyph_warnings": [
+        {
+          "type": "split_uF",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "char_count": 2512,
+      "image_count": 0,
+      "drawing_count": 102,
+      "figure_captions": [
+        "Figure 58: shows the distribution of the internal voltage reference output taken from more than 2100 production",
+        "Figure 58: Internal Reference Accuracy at Room Temperature Histogram",
+        "Figure 59: Solder Heat Shift Distribution Histogram"
+      ],
+      "table_headers": [],
+      "glyph_warnings": []
+    },
+    {
+      "page": 31,
+      "char_count": 1572,
+      "image_count": 0,
+      "drawing_count": 150,
+      "figure_captions": [
+        "Figure 60: Variation of Internal Reference Output (REFIN/REFOUT) vs Supply and Temperature",
+        "Figure 61: Device Connections for Using an External 2.5-V Reference"
+      ],
+      "table_headers": [],
+      "glyph_warnings": [
+        {
+          "type": "q_degC",
+          "count": 1
+        },
+        {
+          "type": "split_uF",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "page": 32,
+      "char_count": 2214,
+      "image_count": 0,
+      "drawing_count": 230,
+      "figure_captions": [
+        "Figure 62: shows that the performance of the internal buffer output is very stable across the entire operating",
+        "Figure 62: Variation of Reference Buffer Output",
+        "Figure 63: Reference Buffer Temperature Drift Histogram",
+        "Figure 64: shows the recommended connection diagram for an application that uses one device in internal",
+        "Figure 64: Multiple Devices Connected With an Internal Reference From One Device"
+      ],
+      "table_headers": [],
+      "glyph_warnings": [
+        {
+          "type": "q_degC",
+          "count": 1
+        },
+        {
+          "type": "split_uF",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "page": 33,
+      "char_count": 1930,
+      "image_count": 0,
+      "drawing_count": 168,
+      "figure_captions": [
+        "Figure 65: shows the recommended connection diagram for an application that uses an external voltage",
+        "Figure 65: Multiple Devices Connected Using an External Reference",
+        "Figure 66: shows the ideal transfer characteristic for each ADC channel for all input ranges. The full-scale range",
+        "Figure 66: 16-Bit ADC Transfer Function (Twos Complement Binary Format)"
+      ],
+      "table_headers": [
+        "Table 2: ADC LSB Values for Different Input Ranges"
+      ],
+      "glyph_warnings": []
+    },
+    {
+      "page": 34,
+      "char_count": 3965,
+      "image_count": 0,
+      "drawing_count": 12,
+      "figure_captions": [],
+      "table_headers": [],
+      "glyph_warnings": []
+    },
+    {
+      "page": 35,
+      "char_count": 4498,
+      "image_count": 0,
+      "drawing_count": 54,
+      "figure_captions": [],
+      "table_headers": [
+        "Table 3: RD/SCLK Pin Functionality"
+      ],
+      "glyph_warnings": [
+        {
+          "type": "colon_ohm",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "page": 36,
+      "char_count": 4170,
+      "image_count": 0,
+      "drawing_count": 54,
+      "figure_captions": [],
+      "table_headers": [
+        "Table 4: FRSTDATA Pin Functionality"
+      ],
+      "glyph_warnings": [
+        {
+          "type": "colon_ohm",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "page": 37,
+      "char_count": 3188,
+      "image_count": 0,
+      "drawing_count": 29,
+      "figure_captions": [],
+      "table_headers": [],
+      "glyph_warnings": [
+        {
+          "type": "colon_ohm",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "page": 38,
+      "char_count": 3520,
+      "image_count": 0,
+      "drawing_count": 44,
+      "figure_captions": [],
+      "table_headers": [
+        "Table 5: Power-Down Mode Selection"
+      ],
+      "glyph_warnings": []
+    },
+    {
+      "page": 39,
+      "char_count": 3336,
+      "image_count": 0,
+      "drawing_count": 138,
+      "figure_captions": [
+        "Figure 67: Simultaneous Sampling of All Input Channels in Parallel Interface Timing Diagram"
+      ],
+      "table_headers": [],
+      "glyph_warnings": [
+        {
+          "type": "colon_ohm",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "page": 40,
+      "char_count": 2805,
+      "image_count": 0,
+      "drawing_count": 136,
+      "figure_captions": [
+        "Figure 68: Simultaneous Sampling of All Input Channels in Parallel Interface Timing Diagram"
+      ],
+      "table_headers": [],
+      "glyph_warnings": [
+        {
+          "type": "colon_ohm",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "page": 41,
+      "char_count": 4377,
+      "image_count": 0,
+      "drawing_count": 68,
+      "figure_captions": [],
+      "table_headers": [
+        "Table 6: Data Read Back Interface Mode Selection"
+      ],
+      "glyph_warnings": [
+        {
+          "type": "colon_ohm",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "page": 42,
+      "char_count": 4174,
+      "image_count": 0,
+      "drawing_count": 23,
+      "figure_captions": [
+        "Figure 5: illustrates the timing diagram for data read in serial mode for one channel of the ADC, framed by the CS"
+      ],
+      "table_headers": [],
+      "glyph_warnings": [
+        {
+          "type": "colon_ohm",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "page": 43,
+      "char_count": 2555,
+      "image_count": 0,
+      "drawing_count": 496,
+      "figure_captions": [
+        "Figure 69: Data Read Back in the Serial Interface Using Either DOUTA or DOUTB Timing Diagram",
+        "Figure 70: Data Read Back in the Serial Interface Using Both DOUTA and DOUTB Timing Diagram"
+      ],
+      "table_headers": [],
+      "glyph_warnings": []
+    },
+    {
+      "page": 44,
+      "char_count": 3123,
+      "image_count": 0,
+      "drawing_count": 97,
+      "figure_captions": [
+        "Figure 71: OSR Mode Operation Timing Diagram"
+      ],
+      "table_headers": [],
+      "glyph_warnings": [
+        {
+          "type": "colon_ohm",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "page": 45,
+      "char_count": 1300,
+      "image_count": 0,
+      "drawing_count": 224,
+      "figure_captions": [
+        "Figure 72: DC Histogram for OSR2",
+        "Figure 73: DC Histogram for OSR4",
+        "Figure 74: DC Histogram for OSR8",
+        "Figure 75: DC Histogram for OSR16",
+        "Figure 76: DC Histogram for OSR32",
+        "Figure 77: DC Histogram for OSR64"
+      ],
+      "table_headers": [],
+      "glyph_warnings": []
+    },
+    {
+      "page": 46,
+      "char_count": 1751,
+      "image_count": 0,
+      "drawing_count": 836,
+      "figure_captions": [
+        "Figure 78: Digital Filter Response for OSR = 2",
+        "Figure 79: Digital Filter Response for OSR = 4",
+        "Figure 80: Digital Filter Response for OSR = 8",
+        "Figure 81: Digital Filter Response for OSR = 16",
+        "Figure 82: Digital Filter Response for OSR = 32",
+        "Figure 83: Digital Filter Response for OSR = 64"
+      ],
+      "table_headers": [],
+      "glyph_warnings": []
+    },
+    {
+      "page": 47,
+      "char_count": 1973,
+      "image_count": 0,
+      "drawing_count": 328,
+      "figure_captions": [
+        "Figure 84: 8-Channel DAQ for Power Automation Using the ADS8588S"
+      ],
+      "table_headers": [],
+      "glyph_warnings": [
+        {
+          "type": "colon_ohm",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "page": 48,
+      "char_count": 3637,
+      "image_count": 0,
+      "drawing_count": 72,
+      "figure_captions": [
+        "Figure 85: Input RC Low-Pass Filter"
+      ],
+      "table_headers": [],
+      "glyph_warnings": [
+        {
+          "type": "colon_ohm",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "page": 49,
+      "char_count": 2149,
+      "image_count": 0,
+      "drawing_count": 96,
+      "figure_captions": [
+        "Figure 86: External Reference Circuit for the ADS8588S"
+      ],
+      "table_headers": [],
+      "glyph_warnings": [
+        {
+          "type": "formfeed_math",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "page": 50,
+      "char_count": 550,
+      "image_count": 1,
+      "drawing_count": 4,
+      "figure_captions": [
+        "Figure 87: shows the frequency spectrum of the data acquired by the ADS8588S for a sinusoidal, ±10-V input at",
+        "Figure 87: Frequency Spectrum for a Sinusoidal ±10-V Signal at 50 Hz"
+      ],
+      "table_headers": [],
+      "glyph_warnings": []
+    },
+    {
+      "page": 51,
+      "char_count": 1631,
+      "image_count": 0,
+      "drawing_count": 88,
+      "figure_captions": [
+        "Figure 88: PSRR Across Frequency (With Decapacitor)"
+      ],
+      "table_headers": [],
+      "glyph_warnings": []
+    },
+    {
+      "page": 52,
+      "char_count": 3294,
+      "image_count": 0,
+      "drawing_count": 4,
+      "figure_captions": [
+        "Figure 89: and Figure 90 illustrate a PCB layout example for the ADS8588S.",
+        "Figure 89: and Figure 90 illustrate a recommended layout for the ADS8588S along with proper decoupling and"
+      ],
+      "table_headers": [],
+      "glyph_warnings": []
+    },
+    {
+      "page": 53,
+      "char_count": 777,
+      "image_count": 0,
+      "drawing_count": 723,
+      "figure_captions": [
+        "Figure 89: Top Layer Layout",
+        "Figure 90: Bottom Layer Layout"
+      ],
+      "table_headers": [],
+      "glyph_warnings": [
+        {
+          "type": "split_uF",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "page": 54,
+      "char_count": 2650,
+      "image_count": 1,
+      "drawing_count": 4,
+      "figure_captions": [],
+      "table_headers": [],
+      "glyph_warnings": []
+    },
+    {
+      "page": 55,
+      "char_count": 3504,
+      "image_count": 0,
+      "drawing_count": 139,
+      "figure_captions": [],
+      "table_headers": [],
+      "glyph_warnings": []
+    },
+    {
+      "page": 56,
+      "char_count": 807,
+      "image_count": 0,
+      "drawing_count": 411,
+      "figure_captions": [],
+      "table_headers": [],
+      "glyph_warnings": []
+    },
+    {
+      "page": 57,
+      "char_count": 281,
+      "image_count": 0,
+      "drawing_count": 172,
+      "figure_captions": [],
+      "table_headers": [],
+      "glyph_warnings": []
+    },
+    {
+      "page": 58,
+      "char_count": 709,
+      "image_count": 0,
+      "drawing_count": 352,
+      "figure_captions": [],
+      "table_headers": [],
+      "glyph_warnings": []
+    },
+    {
+      "page": 59,
+      "char_count": 809,
+      "image_count": 1,
+      "drawing_count": 1665,
+      "figure_captions": [],
+      "table_headers": [],
+      "glyph_warnings": []
+    },
+    {
+      "page": 60,
+      "char_count": 712,
+      "image_count": 0,
+      "drawing_count": 1759,
+      "figure_captions": [],
+      "table_headers": [],
+      "glyph_warnings": []
+    },
+    {
+      "page": 61,
+      "char_count": 522,
+      "image_count": 0,
+      "drawing_count": 1700,
+      "figure_captions": [],
+      "table_headers": [],
+      "glyph_warnings": []
+    },
+    {
+      "page": 62,
+      "char_count": 2049,
+      "image_count": 0,
+      "drawing_count": 0,
+      "figure_captions": [],
+      "table_headers": [],
+      "glyph_warnings": []
+    }
+  ]
+}

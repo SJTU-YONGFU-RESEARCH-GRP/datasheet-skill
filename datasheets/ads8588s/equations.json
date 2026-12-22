@@ -1,0 +1,36 @@
+{
+  "equations": [
+    {
+      "id": "spec_iikg",
+      "label": "Input Leakage Current",
+      "latex": "I_{\\text{lkg(in)}} = \\frac{V_{\\text{IN}} - 2}{R_{\\text{IN}}}",
+      "units": "µA (when VIN in V, RIN in MΩ)",
+      "page": 8,
+      "context": "Electrical Characteristics, Analog Inputs"
+    },
+    {
+      "id": "lsb_size",
+      "label": "ADC LSB Size",
+      "latex": "\\text{LSB} = \\frac{\\text{FSR}}{2^{16}} = \\frac{\\text{FSR}}{65536}",
+      "units": "V (305.18 µV for ±10 V, 152.59 µV for ±5 V)",
+      "page": 33,
+      "context": "8.3.9 ADC Transfer Function"
+    },
+    {
+      "id": "eq_1",
+      "label": "Equation 1 — Minimum Required Front-End Bandwidth",
+      "latex": "f_{\\text{MIN}} = (20 + 1) \\times 60\\text{ Hz} = 1260\\text{ Hz}",
+      "units": "Hz",
+      "page": 49,
+      "context": "9.2.1.2 Detailed Design Procedure (20 harmonics on 60-Hz power line)"
+    },
+    {
+      "id": "eq_2",
+      "label": "Equation 2 — Balanced Input RC Low-Pass Filter Cutoff",
+      "latex": "f_{-3\\text{dB}} = \\frac{1}{2\\pi \\times (R_1 + R_2) \\times C_1} = \\frac{1}{2\\pi \\times (4.3\\text{ k}\\Omega + 4.3\\text{ k}\\Omega) \\times 5.6\\text{ nF}} = 3.3\\text{ kHz}",
+      "units": "Hz",
+      "page": 49,
+      "context": "9.2.1.2 Detailed Design Procedure (Figure 85)"
+    }
+  ]
+}

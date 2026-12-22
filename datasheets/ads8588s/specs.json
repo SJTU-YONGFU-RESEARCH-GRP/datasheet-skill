@@ -1,0 +1,2070 @@
+{
+  "part_number": "ADS8588S",
+  "document_id": "SBAS642A",
+  "sections": [
+    {
+      "section_id": "7.1",
+      "section_title": "Absolute Maximum Ratings",
+      "global_conditions": "TA = 25°C",
+      "entries": [
+        {
+          "group": "VOLTAGES",
+          "symbol": "AVDD-AGND",
+          "parameter": "AVDD to AGND",
+          "test_conditions": "",
+          "min": -0.3,
+          "typ": "",
+          "max": 7.0,
+          "unit": "V",
+          "test_level": "",
+          "footnote_refs": [
+            "1"
+          ],
+          "page": 6
+        },
+        {
+          "group": "VOLTAGES",
+          "symbol": "DVDD-DGND",
+          "parameter": "DVDD to DGND",
+          "test_conditions": "",
+          "min": -0.3,
+          "typ": "",
+          "max": 7.0,
+          "unit": "V",
+          "test_level": "",
+          "footnote_refs": [
+            "1"
+          ],
+          "page": 6
+        },
+        {
+          "group": "VOLTAGES",
+          "symbol": "AGND-DGND",
+          "parameter": "AGND to DGND",
+          "test_conditions": "",
+          "min": -0.3,
+          "typ": "",
+          "max": 0.3,
+          "unit": "V",
+          "test_level": "",
+          "footnote_refs": [
+            "1"
+          ],
+          "page": 6
+        },
+        {
+          "group": "VOLTAGES",
+          "symbol": "VIN",
+          "parameter": "Analog input voltage to AGND",
+          "test_conditions": "",
+          "min": -15,
+          "typ": "",
+          "max": 15,
+          "unit": "V",
+          "test_level": "",
+          "footnote_refs": [
+            "1",
+            "2"
+          ],
+          "page": 6
+        },
+        {
+          "group": "VOLTAGES",
+          "symbol": "VDIG",
+          "parameter": "Digital input to DGND",
+          "test_conditions": "",
+          "min": -0.3,
+          "typ": "",
+          "max": "DVDD + 0.3",
+          "unit": "V",
+          "test_level": "",
+          "footnote_refs": [
+            "1"
+          ],
+          "page": 6
+        },
+        {
+          "group": "VOLTAGES",
+          "symbol": "REFIN",
+          "parameter": "REFIN to AGND",
+          "test_conditions": "",
+          "min": -0.3,
+          "typ": "",
+          "max": "AVDD + 0.3",
+          "unit": "V",
+          "test_level": "",
+          "footnote_refs": [
+            "1"
+          ],
+          "page": 6
+        },
+        {
+          "group": "CURRENTS",
+          "symbol": "IIN",
+          "parameter": "Input current to any pin except supplies",
+          "test_conditions": "",
+          "min": -10,
+          "typ": "",
+          "max": 10,
+          "unit": "mA",
+          "test_level": "",
+          "footnote_refs": [
+            "1",
+            "2"
+          ],
+          "page": 6
+        },
+        {
+          "group": "TEMPERATURE",
+          "symbol": "TA_abs",
+          "parameter": "Operating temperature",
+          "test_conditions": "",
+          "min": -40,
+          "typ": "",
+          "max": 125,
+          "unit": "°C",
+          "test_level": "",
+          "footnote_refs": [
+            "1"
+          ],
+          "page": 6
+        },
+        {
+          "group": "TEMPERATURE",
+          "symbol": "TJ",
+          "parameter": "Junction temperature",
+          "test_conditions": "",
+          "min": "",
+          "typ": "",
+          "max": 150,
+          "unit": "°C",
+          "test_level": "",
+          "footnote_refs": [
+            "1"
+          ],
+          "page": 6
+        },
+        {
+          "group": "TEMPERATURE",
+          "symbol": "Tstg",
+          "parameter": "Storage temperature",
+          "test_conditions": "",
+          "min": -65,
+          "typ": "",
+          "max": 150,
+          "unit": "°C",
+          "test_level": "",
+          "footnote_refs": [
+            "1"
+          ],
+          "page": 6
+        }
+      ]
+    },
+    {
+      "section_id": "7.2",
+      "section_title": "ESD Ratings",
+      "global_conditions": "",
+      "entries": [
+        {
+          "group": "HBM",
+          "symbol": "V(ESD)_HBM",
+          "parameter": "Human-body model (ANSI/ESDA/JEDEC JS-001)",
+          "test_conditions": "All pins except analog inputs",
+          "min": "",
+          "typ": "±2000",
+          "max": "",
+          "unit": "V",
+          "test_level": "",
+          "footnote_refs": [
+            "1"
+          ],
+          "page": 7
+        },
+        {
+          "group": "HBM",
+          "symbol": "V(ESD)_HBM_AIN",
+          "parameter": "Human-body model (ANSI/ESDA/JEDEC JS-001)",
+          "test_conditions": "Analog input pins only",
+          "min": "",
+          "typ": "±7000",
+          "max": "",
+          "unit": "V",
+          "test_level": "",
+          "footnote_refs": [
+            "1"
+          ],
+          "page": 7
+        },
+        {
+          "group": "CDM",
+          "symbol": "V(ESD)_CDM",
+          "parameter": "Charged-device model (JESD22-C101)",
+          "test_conditions": "All pins",
+          "min": "",
+          "typ": "±500",
+          "max": "",
+          "unit": "V",
+          "test_level": "",
+          "footnote_refs": [
+            "2"
+          ],
+          "page": 7
+        }
+      ]
+    },
+    {
+      "section_id": "7.3",
+      "section_title": "Recommended Operating Conditions",
+      "global_conditions": "over operating free-air temp range",
+      "entries": [
+        {
+          "group": "SUPPLY",
+          "symbol": "AVDD",
+          "parameter": "Analog supply voltage",
+          "test_conditions": "",
+          "min": 4.75,
+          "typ": 5,
+          "max": 5.25,
+          "unit": "V",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 7
+        },
+        {
+          "group": "SUPPLY",
+          "symbol": "DVDD",
+          "parameter": "Digital supply voltage",
+          "test_conditions": "",
+          "min": 2.3,
+          "typ": 3.3,
+          "max": "AVDD",
+          "unit": "V",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 7
+        }
+      ]
+    },
+    {
+      "section_id": "7.4",
+      "section_title": "Thermal Information",
+      "global_conditions": "",
+      "entries": [
+        {
+          "group": "PM_LQFP_64",
+          "symbol": "RθJA",
+          "parameter": "Junction-to-ambient thermal resistance",
+          "test_conditions": "64-pin PM (LQFP)",
+          "min": "",
+          "typ": 46.0,
+          "max": "",
+          "unit": "°C/W",
+          "test_level": "",
+          "footnote_refs": [
+            "1"
+          ],
+          "page": 7
+        },
+        {
+          "group": "PM_LQFP_64",
+          "symbol": "RθJC(top)",
+          "parameter": "Junction-to-case (top) thermal resistance",
+          "test_conditions": "64-pin PM (LQFP)",
+          "min": "",
+          "typ": 7.8,
+          "max": "",
+          "unit": "°C/W",
+          "test_level": "",
+          "footnote_refs": [
+            "1"
+          ],
+          "page": 7
+        },
+        {
+          "group": "PM_LQFP_64",
+          "symbol": "RθJB",
+          "parameter": "Junction-to-board thermal resistance",
+          "test_conditions": "64-pin PM (LQFP)",
+          "min": "",
+          "typ": 20.1,
+          "max": "",
+          "unit": "°C/W",
+          "test_level": "",
+          "footnote_refs": [
+            "1"
+          ],
+          "page": 7
+        },
+        {
+          "group": "PM_LQFP_64",
+          "symbol": "ψJT",
+          "parameter": "Junction-to-top characterization parameter",
+          "test_conditions": "64-pin PM (LQFP)",
+          "min": "",
+          "typ": 0.3,
+          "max": "",
+          "unit": "°C/W",
+          "test_level": "",
+          "footnote_refs": [
+            "1"
+          ],
+          "page": 7
+        },
+        {
+          "group": "PM_LQFP_64",
+          "symbol": "ψJB",
+          "parameter": "Junction-to-board characterization parameter",
+          "test_conditions": "64-pin PM (LQFP)",
+          "min": "",
+          "typ": 19.6,
+          "max": "",
+          "unit": "°C/W",
+          "test_level": "",
+          "footnote_refs": [
+            "1"
+          ],
+          "page": 7
+        },
+        {
+          "group": "PM_LQFP_64",
+          "symbol": "RθJC(bot)",
+          "parameter": "Junction-to-case (bottom) thermal resistance",
+          "test_conditions": "64-pin PM (LQFP)",
+          "min": "",
+          "typ": "N/A",
+          "max": "",
+          "unit": "°C/W",
+          "test_level": "",
+          "footnote_refs": [
+            "1"
+          ],
+          "page": 7
+        }
+      ]
+    },
+    {
+      "section_id": "7.5",
+      "section_title": "Electrical Characteristics",
+      "global_conditions": "min/max at TA = –40°C to +125°C, AVDD = 4.75 V to 5.25 V; typ at TA = 25°C, AVDD = 5 V, DVDD = 3 V, VREF = 2.5 V (internal), fSAMPLE = 200 kSPS (unless otherwise noted)",
+      "entries": [
+        {
+          "group": "ANALOG INPUTS",
+          "symbol": "FSR",
+          "parameter": "Full-scale input span (AIN_nP to AIN_nGND)",
+          "test_conditions": "RANGE = 1",
+          "min": -10,
+          "typ": "",
+          "max": 10,
+          "unit": "V",
+          "test_level": "A",
+          "footnote_refs": [
+            "2"
+          ],
+          "page": 8
+        },
+        {
+          "group": "ANALOG INPUTS",
+          "symbol": "FSR",
+          "parameter": "Full-scale input span (AIN_nP to AIN_nGND)",
+          "test_conditions": "RANGE = 0",
+          "min": -5,
+          "typ": "",
+          "max": 5,
+          "unit": "V",
+          "test_level": "A",
+          "footnote_refs": [
+            "2"
+          ],
+          "page": 8
+        },
+        {
+          "group": "ANALOG INPUTS",
+          "symbol": "AIN_nGND",
+          "parameter": "Operating input range, negative input",
+          "test_conditions": "All input ranges",
+          "min": -0.3,
+          "typ": 0,
+          "max": 0.3,
+          "unit": "V",
+          "test_level": "B",
+          "footnote_refs": [],
+          "page": 8
+        },
+        {
+          "group": "ANALOG INPUTS",
+          "symbol": "RIN",
+          "parameter": "Input impedance",
+          "test_conditions": "TA = 25°C",
+          "min": 0.85,
+          "typ": 1,
+          "max": 1.15,
+          "unit": "MΩ",
+          "test_level": "B",
+          "footnote_refs": [],
+          "page": 8
+        },
+        {
+          "group": "ANALOG INPUTS",
+          "symbol": "RIN_drift",
+          "parameter": "Input impedance drift",
+          "test_conditions": "All input ranges",
+          "min": -25,
+          "typ": "±7",
+          "max": 25,
+          "unit": "ppm/°C",
+          "test_level": "B",
+          "footnote_refs": [],
+          "page": 8
+        },
+        {
+          "group": "ANALOG INPUTS",
+          "symbol": "IIkg(in)",
+          "parameter": "Input leakage current",
+          "test_conditions": "AIN_nP = VIN, all input ranges",
+          "min": "",
+          "typ": "(VIN - 2)/RIN",
+          "max": "",
+          "unit": "µA",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 8
+        },
+        {
+          "group": "SYSTEM PERFORMANCE",
+          "symbol": "N",
+          "parameter": "Resolution",
+          "test_conditions": "",
+          "min": 16,
+          "typ": "",
+          "max": "",
+          "unit": "Bits",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 8
+        },
+        {
+          "group": "SYSTEM PERFORMANCE",
+          "symbol": "NMC",
+          "parameter": "No missing codes",
+          "test_conditions": "",
+          "min": 16,
+          "typ": "",
+          "max": "",
+          "unit": "Bits",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 8
+        },
+        {
+          "group": "SYSTEM PERFORMANCE",
+          "symbol": "DNL",
+          "parameter": "Differential nonlinearity",
+          "test_conditions": "All input ranges",
+          "min": -0.5,
+          "typ": "±0.35",
+          "max": 0.5,
+          "unit": "LSB",
+          "test_level": "A",
+          "footnote_refs": [
+            "3"
+          ],
+          "page": 8
+        },
+        {
+          "group": "SYSTEM PERFORMANCE",
+          "symbol": "INL",
+          "parameter": "Integral nonlinearity (endpoint)",
+          "test_conditions": "All input ranges",
+          "min": -1.5,
+          "typ": "±0.45",
+          "max": 1.5,
+          "unit": "LSB",
+          "test_level": "A",
+          "footnote_refs": [
+            "4"
+          ],
+          "page": 8
+        },
+        {
+          "group": "SYSTEM PERFORMANCE",
+          "symbol": "EG",
+          "parameter": "Gain error",
+          "test_conditions": "External ref, TA = -40°C to +85°C",
+          "min": -64,
+          "typ": "±4",
+          "max": 64,
+          "unit": "LSB",
+          "test_level": "A",
+          "footnote_refs": [
+            "5"
+          ],
+          "page": 8
+        },
+        {
+          "group": "SYSTEM PERFORMANCE",
+          "symbol": "EG",
+          "parameter": "Gain error",
+          "test_conditions": "External ref, TA = -40°C to +125°C",
+          "min": -64,
+          "typ": "±4",
+          "max": 96,
+          "unit": "LSB",
+          "test_level": "A",
+          "footnote_refs": [
+            "5"
+          ],
+          "page": 8
+        },
+        {
+          "group": "SYSTEM PERFORMANCE",
+          "symbol": "EG",
+          "parameter": "Gain error",
+          "test_conditions": "Internal ref, all input ranges",
+          "min": "",
+          "typ": "±4",
+          "max": "",
+          "unit": "LSB",
+          "test_level": "A",
+          "footnote_refs": [
+            "5"
+          ],
+          "page": 8
+        },
+        {
+          "group": "SYSTEM PERFORMANCE",
+          "symbol": "EG_match",
+          "parameter": "Gain error matching (ch-to-ch)",
+          "test_conditions": "±10 V",
+          "min": "",
+          "typ": 10,
+          "max": 60,
+          "unit": "LSB",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 8
+        },
+        {
+          "group": "SYSTEM PERFORMANCE",
+          "symbol": "EG_match",
+          "parameter": "Gain error matching (ch-to-ch)",
+          "test_conditions": "±5 V",
+          "min": "",
+          "typ": 12,
+          "max": 60,
+          "unit": "LSB",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 8
+        },
+        {
+          "group": "SYSTEM PERFORMANCE",
+          "symbol": "EG_drift",
+          "parameter": "Gain error temperature drift",
+          "test_conditions": "External ref, all ranges",
+          "min": -14,
+          "typ": "±6",
+          "max": 14,
+          "unit": "ppm/°C",
+          "test_level": "B",
+          "footnote_refs": [],
+          "page": 8
+        },
+        {
+          "group": "SYSTEM PERFORMANCE",
+          "symbol": "EG_drift",
+          "parameter": "Gain error temperature drift",
+          "test_conditions": "Internal ref, all ranges",
+          "min": "",
+          "typ": "±10",
+          "max": "",
+          "unit": "ppm/°C",
+          "test_level": "B",
+          "footnote_refs": [],
+          "page": 8
+        },
+        {
+          "group": "SYSTEM PERFORMANCE",
+          "symbol": "EO",
+          "parameter": "Offset error",
+          "test_conditions": "±10 V / ±5 V",
+          "min": -1.8,
+          "typ": "±0.15",
+          "max": 1.8,
+          "unit": "mV",
+          "test_level": "B",
+          "footnote_refs": [],
+          "page": 8
+        },
+        {
+          "group": "SYSTEM PERFORMANCE",
+          "symbol": "EO_match",
+          "parameter": "Offset error matching (ch-to-ch)",
+          "test_conditions": "All input ranges",
+          "min": "",
+          "typ": 0.3,
+          "max": 2.4,
+          "unit": "mV",
+          "test_level": "B",
+          "footnote_refs": [],
+          "page": 8
+        },
+        {
+          "group": "SYSTEM PERFORMANCE",
+          "symbol": "EO_drift",
+          "parameter": "Offset error temperature drift",
+          "test_conditions": "All input ranges",
+          "min": -3,
+          "typ": "±0.3",
+          "max": 3,
+          "unit": "ppm/°C",
+          "test_level": "B",
+          "footnote_refs": [],
+          "page": 8
+        },
+        {
+          "group": "SAMPLING DYNAMICS",
+          "symbol": "tACQ",
+          "parameter": "Acquisition time",
+          "test_conditions": "",
+          "min": 1,
+          "typ": "",
+          "max": "",
+          "unit": "µs",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 8
+        },
+        {
+          "group": "SAMPLING DYNAMICS",
+          "symbol": "fS",
+          "parameter": "Max throughput rate per channel without latency",
+          "test_conditions": "All 8 channels included",
+          "min": "",
+          "typ": "",
+          "max": 200,
+          "unit": "kSPS",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 8
+        },
+        {
+          "group": "DYNAMIC CHARACTERISTICS",
+          "symbol": "SNR",
+          "parameter": "SNR, no oversampling (1 kHz, -0.5 dBFS)",
+          "test_conditions": "±10 V",
+          "min": 91,
+          "typ": 92.7,
+          "max": "",
+          "unit": "dB",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 9
+        },
+        {
+          "group": "DYNAMIC CHARACTERISTICS",
+          "symbol": "SNR",
+          "parameter": "SNR, no oversampling (1 kHz, -0.5 dBFS)",
+          "test_conditions": "±5 V",
+          "min": 90.4,
+          "typ": 92.2,
+          "max": "",
+          "unit": "dB",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 9
+        },
+        {
+          "group": "DYNAMIC CHARACTERISTICS",
+          "symbol": "SNROSR",
+          "parameter": "SNR, OSR=16x (130 Hz, -0.5 dBFS)",
+          "test_conditions": "±10 V",
+          "min": 95.5,
+          "typ": 96.4,
+          "max": "",
+          "unit": "dB",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 9
+        },
+        {
+          "group": "DYNAMIC CHARACTERISTICS",
+          "symbol": "SNROSR",
+          "parameter": "SNR, OSR=16x (130 Hz, -0.5 dBFS)",
+          "test_conditions": "±5 V",
+          "min": 94.4,
+          "typ": 95.5,
+          "max": "",
+          "unit": "dB",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 9
+        },
+        {
+          "group": "DYNAMIC CHARACTERISTICS",
+          "symbol": "THD",
+          "parameter": "Total harmonic distortion (1 kHz, -0.5 dBFS)",
+          "test_conditions": "All input ranges",
+          "min": "",
+          "typ": -114,
+          "max": -95,
+          "unit": "dB",
+          "test_level": "B",
+          "footnote_refs": [
+            "6"
+          ],
+          "page": 9
+        },
+        {
+          "group": "DYNAMIC CHARACTERISTICS",
+          "symbol": "SINAD",
+          "parameter": "SINAD, no oversampling (1 kHz, -0.5 dBFS)",
+          "test_conditions": "±10 V",
+          "min": 90.7,
+          "typ": 92.7,
+          "max": "",
+          "unit": "dB",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 9
+        },
+        {
+          "group": "DYNAMIC CHARACTERISTICS",
+          "symbol": "SINAD",
+          "parameter": "SINAD, no oversampling (1 kHz, -0.5 dBFS)",
+          "test_conditions": "±5 V",
+          "min": 90.2,
+          "typ": 92.1,
+          "max": "",
+          "unit": "dB",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 9
+        },
+        {
+          "group": "DYNAMIC CHARACTERISTICS",
+          "symbol": "SINADOSR",
+          "parameter": "SINAD, OSR=16x (130 Hz, -0.5 dBFS)",
+          "test_conditions": "±10 V",
+          "min": 95,
+          "typ": 96.4,
+          "max": "",
+          "unit": "dB",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 9
+        },
+        {
+          "group": "DYNAMIC CHARACTERISTICS",
+          "symbol": "SINADOSR",
+          "parameter": "SINAD, OSR=16x (130 Hz, -0.5 dBFS)",
+          "test_conditions": "±5 V",
+          "min": 94,
+          "typ": 95.4,
+          "max": "",
+          "unit": "dB",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 9
+        },
+        {
+          "group": "DYNAMIC CHARACTERISTICS",
+          "symbol": "SFDR",
+          "parameter": "Spurious-free dynamic range (1 kHz, -0.5 dBFS)",
+          "test_conditions": "All input ranges",
+          "min": "",
+          "typ": -118,
+          "max": "",
+          "unit": "dB",
+          "test_level": "B",
+          "footnote_refs": [],
+          "page": 9
+        },
+        {
+          "group": "DYNAMIC CHARACTERISTICS",
+          "symbol": "XTALK",
+          "parameter": "Crosstalk isolation",
+          "test_conditions": "Up to 160 kHz full-scale",
+          "min": "",
+          "typ": -95,
+          "max": "",
+          "unit": "dB",
+          "test_level": "A",
+          "footnote_refs": [
+            "7"
+          ],
+          "page": 9
+        },
+        {
+          "group": "DYNAMIC CHARACTERISTICS",
+          "symbol": "BW(-3dB)",
+          "parameter": "Small-signal bandwidth (-3 dB)",
+          "test_conditions": "TA = 25°C, ±10 V",
+          "min": "",
+          "typ": 24,
+          "max": "",
+          "unit": "kHz",
+          "test_level": "B",
+          "footnote_refs": [],
+          "page": 9
+        },
+        {
+          "group": "DYNAMIC CHARACTERISTICS",
+          "symbol": "BW(-3dB)",
+          "parameter": "Small-signal bandwidth (-3 dB)",
+          "test_conditions": "TA = 25°C, ±5 V",
+          "min": "",
+          "typ": 16,
+          "max": "",
+          "unit": "kHz",
+          "test_level": "B",
+          "footnote_refs": [],
+          "page": 9
+        },
+        {
+          "group": "DYNAMIC CHARACTERISTICS",
+          "symbol": "BW(-0.1dB)",
+          "parameter": "Small-signal bandwidth (-0.1 dB)",
+          "test_conditions": "TA = 25°C, ±10 V",
+          "min": "",
+          "typ": 14,
+          "max": "",
+          "unit": "kHz",
+          "test_level": "B",
+          "footnote_refs": [],
+          "page": 9
+        },
+        {
+          "group": "DYNAMIC CHARACTERISTICS",
+          "symbol": "BW(-0.1dB)",
+          "parameter": "Small-signal bandwidth (-0.1 dB)",
+          "test_conditions": "TA = 25°C, ±5 V",
+          "min": "",
+          "typ": 9.5,
+          "max": "",
+          "unit": "kHz",
+          "test_level": "B",
+          "footnote_refs": [],
+          "page": 9
+        },
+        {
+          "group": "DYNAMIC CHARACTERISTICS",
+          "symbol": "tGROUP",
+          "parameter": "Group delay",
+          "test_conditions": "±10 V",
+          "min": "",
+          "typ": 13,
+          "max": "",
+          "unit": "µs",
+          "test_level": "C",
+          "footnote_refs": [],
+          "page": 9
+        },
+        {
+          "group": "DYNAMIC CHARACTERISTICS",
+          "symbol": "tGROUP",
+          "parameter": "Group delay",
+          "test_conditions": "±5 V",
+          "min": "",
+          "typ": 19,
+          "max": "",
+          "unit": "µs",
+          "test_level": "C",
+          "footnote_refs": [],
+          "page": 9
+        },
+        {
+          "group": "INTERNAL REFERENCE OUTPUT",
+          "symbol": "VREF",
+          "parameter": "Voltage on REFIN/REFOUT",
+          "test_conditions": "TA = 25°C, REFSEL = 1",
+          "min": 2.4975,
+          "typ": 2.5,
+          "max": 2.5025,
+          "unit": "V",
+          "test_level": "A",
+          "footnote_refs": [
+            "8"
+          ],
+          "page": 9
+        },
+        {
+          "group": "INTERNAL REFERENCE OUTPUT",
+          "symbol": "VREF_drift",
+          "parameter": "Internal ref temp drift",
+          "test_conditions": "REFSEL = 1",
+          "min": "",
+          "typ": 7.5,
+          "max": "",
+          "unit": "ppm/°C",
+          "test_level": "B",
+          "footnote_refs": [],
+          "page": 9
+        },
+        {
+          "group": "INTERNAL REFERENCE OUTPUT",
+          "symbol": "C(REFIN_REFOUT)",
+          "parameter": "Decoupling cap on REFIN/REFOUT",
+          "test_conditions": "REFSEL = 1",
+          "min": 10,
+          "typ": "",
+          "max": "",
+          "unit": "µF",
+          "test_level": "B",
+          "footnote_refs": [
+            "9"
+          ],
+          "page": 9
+        },
+        {
+          "group": "INTERNAL REFERENCE OUTPUT",
+          "symbol": "V(REFCAP)",
+          "parameter": "Ref voltage to ADC (REFCAPA/B)",
+          "test_conditions": "TA = 25°C",
+          "min": 3.996,
+          "typ": 4.0,
+          "max": 4.004,
+          "unit": "V",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 9
+        },
+        {
+          "group": "INTERNAL REFERENCE OUTPUT",
+          "symbol": "Z_REFBUF",
+          "parameter": "Ref buffer output impedance",
+          "test_conditions": "",
+          "min": "",
+          "typ": 0.5,
+          "max": 1,
+          "unit": "Ω",
+          "test_level": "C",
+          "footnote_refs": [],
+          "page": 9
+        },
+        {
+          "group": "INTERNAL REFERENCE OUTPUT",
+          "symbol": "VREFCAP_drift",
+          "parameter": "Ref buffer output temp drift",
+          "test_conditions": "",
+          "min": "",
+          "typ": 5,
+          "max": "",
+          "unit": "ppm/°C",
+          "test_level": "B",
+          "footnote_refs": [],
+          "page": 9
+        },
+        {
+          "group": "INTERNAL REFERENCE OUTPUT",
+          "symbol": "C(REFCAP)",
+          "parameter": "Decoupling cap on REFCAPA/B",
+          "test_conditions": "",
+          "min": 10,
+          "typ": "",
+          "max": "",
+          "unit": "µF",
+          "test_level": "B",
+          "footnote_refs": [],
+          "page": 9
+        },
+        {
+          "group": "INTERNAL REFERENCE OUTPUT",
+          "symbol": "tON_REF",
+          "parameter": "Turn-on time",
+          "test_conditions": "C(REFCAP)=10 µF, C(REFIN)=10 µF",
+          "min": "",
+          "typ": 25,
+          "max": "",
+          "unit": "ms",
+          "test_level": "B",
+          "footnote_refs": [],
+          "page": 9
+        },
+        {
+          "group": "EXTERNAL REFERENCE INPUT",
+          "symbol": "VREFIO_EXT",
+          "parameter": "External ref voltage on REFIO",
+          "test_conditions": "REFSEL = 0",
+          "min": 2.475,
+          "typ": 2.5,
+          "max": 2.525,
+          "unit": "V",
+          "test_level": "B",
+          "footnote_refs": [],
+          "page": 9
+        },
+        {
+          "group": "EXTERNAL REFERENCE INPUT",
+          "symbol": "Z_REF_IN",
+          "parameter": "Reference input impedance",
+          "test_conditions": "REFSEL = 0",
+          "min": "",
+          "typ": 100,
+          "max": "",
+          "unit": "MΩ",
+          "test_level": "C",
+          "footnote_refs": [],
+          "page": 9
+        },
+        {
+          "group": "EXTERNAL REFERENCE INPUT",
+          "symbol": "C_REF_IN",
+          "parameter": "Reference input capacitance",
+          "test_conditions": "REFSEL = 0",
+          "min": "",
+          "typ": 10,
+          "max": "",
+          "unit": "pF",
+          "test_level": "C",
+          "footnote_refs": [],
+          "page": 9
+        },
+        {
+          "group": "POWER SUPPLY",
+          "symbol": "IAVDD_DYN",
+          "parameter": "Analog supply current (operational)",
+          "test_conditions": "Internal ref, 200 kSPS",
+          "min": "",
+          "typ": 17.7,
+          "max": 24.0,
+          "unit": "mA",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 10
+        },
+        {
+          "group": "POWER SUPPLY",
+          "symbol": "IAVDD_DYN",
+          "parameter": "Analog supply current (operational)",
+          "test_conditions": "External ref, 200 kSPS",
+          "min": "",
+          "typ": 17.1,
+          "max": 24.0,
+          "unit": "mA",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 10
+        },
+        {
+          "group": "POWER SUPPLY",
+          "symbol": "IAVDD_STC",
+          "parameter": "Analog supply current (static)",
+          "test_conditions": "Internal ref, not converting",
+          "min": "",
+          "typ": 12.4,
+          "max": 17.0,
+          "unit": "mA",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 10
+        },
+        {
+          "group": "POWER SUPPLY",
+          "symbol": "IAVDD_STC",
+          "parameter": "Analog supply current (static)",
+          "test_conditions": "External ref, not converting",
+          "min": "",
+          "typ": 12.0,
+          "max": 17.0,
+          "unit": "mA",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 10
+        },
+        {
+          "group": "POWER SUPPLY",
+          "symbol": "IAVDD_STDBY",
+          "parameter": "AVDD standby current",
+          "test_conditions": "Internal ref, STBY mode",
+          "min": "",
+          "typ": 4.2,
+          "max": 5.5,
+          "unit": "mA",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 10
+        },
+        {
+          "group": "POWER SUPPLY",
+          "symbol": "IAVDD_STDBY",
+          "parameter": "AVDD standby current",
+          "test_conditions": "External ref, STBY mode",
+          "min": "",
+          "typ": 3.8,
+          "max": 5.5,
+          "unit": "mA",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 10
+        },
+        {
+          "group": "POWER SUPPLY",
+          "symbol": "IAVDD_PWR_DN",
+          "parameter": "AVDD power-down current",
+          "test_conditions": "PWR_DN, TA = -40°C to +85°C",
+          "min": "",
+          "typ": 0.2,
+          "max": 6,
+          "unit": "µA",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 10
+        },
+        {
+          "group": "POWER SUPPLY",
+          "symbol": "IDVDD_DYN",
+          "parameter": "Digital supply current (operational)",
+          "test_conditions": "DVDD = 3.3 V, 200 kSPS",
+          "min": "",
+          "typ": 0.15,
+          "max": 0.3,
+          "unit": "mA",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 10
+        },
+        {
+          "group": "POWER SUPPLY",
+          "symbol": "IDVDD_STDBY",
+          "parameter": "DVDD standby current",
+          "test_conditions": "STBY mode",
+          "min": "",
+          "typ": 0.05,
+          "max": 1.5,
+          "unit": "µA",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 10
+        },
+        {
+          "group": "POWER SUPPLY",
+          "symbol": "IDVDD_PWR-DN",
+          "parameter": "DVDD power-down current",
+          "test_conditions": "PWR_DN mode",
+          "min": "",
+          "typ": 0.05,
+          "max": 1.5,
+          "unit": "µA",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 10
+        },
+        {
+          "group": "DIGITAL INPUTS (CMOS)",
+          "symbol": "VIH",
+          "parameter": "Digital high input voltage",
+          "test_conditions": "DVDD > 2.3 V",
+          "min": "0.7 × DVDD",
+          "typ": "",
+          "max": "DVDD + 0.3",
+          "unit": "V",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 10
+        },
+        {
+          "group": "DIGITAL INPUTS (CMOS)",
+          "symbol": "VIL",
+          "parameter": "Digital low input voltage",
+          "test_conditions": "DVDD > 2.3 V",
+          "min": -0.3,
+          "typ": "",
+          "max": "0.3 × DVDD",
+          "unit": "V",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 10
+        },
+        {
+          "group": "DIGITAL INPUTS (CMOS)",
+          "symbol": "ILKG_DI",
+          "parameter": "Input leakage current",
+          "test_conditions": "",
+          "min": "",
+          "typ": "",
+          "max": 100,
+          "unit": "nA",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 10
+        },
+        {
+          "group": "DIGITAL INPUTS (CMOS)",
+          "symbol": "CIN_DI",
+          "parameter": "Input pin capacitance",
+          "test_conditions": "",
+          "min": "",
+          "typ": 5,
+          "max": "",
+          "unit": "pF",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 10
+        },
+        {
+          "group": "DIGITAL OUTPUTS (CMOS)",
+          "symbol": "VOH",
+          "parameter": "Digital high output voltage",
+          "test_conditions": "IO = 100-µA source",
+          "min": "0.8 × DVDD",
+          "typ": "",
+          "max": "DVDD",
+          "unit": "V",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 10
+        },
+        {
+          "group": "DIGITAL OUTPUTS (CMOS)",
+          "symbol": "VOL",
+          "parameter": "Digital low output voltage",
+          "test_conditions": "IO = 100-µA sink",
+          "min": 0,
+          "typ": "",
+          "max": "0.2 × DVDD",
+          "unit": "V",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 10
+        },
+        {
+          "group": "DIGITAL OUTPUTS (CMOS)",
+          "symbol": "ILKG_DOZ",
+          "parameter": "Floating state leakage (SDO)",
+          "test_conditions": "",
+          "min": "",
+          "typ": "",
+          "max": 1,
+          "unit": "µA",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 10
+        },
+        {
+          "group": "DIGITAL OUTPUTS (CMOS)",
+          "symbol": "COUT_DO",
+          "parameter": "Internal pin capacitance",
+          "test_conditions": "",
+          "min": "",
+          "typ": 5,
+          "max": "",
+          "unit": "pF",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 10
+        },
+        {
+          "group": "TEMPERATURE RANGE",
+          "symbol": "TA",
+          "parameter": "Operating free-air temperature",
+          "test_conditions": "",
+          "min": -40,
+          "typ": "",
+          "max": 125,
+          "unit": "°C",
+          "test_level": "A",
+          "footnote_refs": [],
+          "page": 10
+        }
+      ]
+    },
+    {
+      "section_id": "7.6",
+      "section_title": "Timing Requirements: CONVST Control",
+      "global_conditions": "TA = –40°C to +125°C, typ TA = 25°C, AVDD = 5 V, 2.3 V ≤ DVDD ≤ 5.25 V, VREF = 2.5 V (internal), load = 20 pF, fSAMPLE = 200 kSPS",
+      "entries": [
+        {
+          "group": "CONVST",
+          "symbol": "tACQ",
+          "parameter": "Acquisition time",
+          "test_conditions": "BUSY falling to trailing CONVST rising",
+          "min": 1,
+          "typ": "",
+          "max": "",
+          "unit": "µs",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 11
+        },
+        {
+          "group": "CONVST",
+          "symbol": "tPH_CN",
+          "parameter": "CONVSTA/B pulse high time",
+          "test_conditions": "",
+          "min": 25,
+          "typ": "",
+          "max": "",
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 11
+        },
+        {
+          "group": "CONVST",
+          "symbol": "tPL_CN",
+          "parameter": "CONVSTA/B pulse low time",
+          "test_conditions": "",
+          "min": 25,
+          "typ": "",
+          "max": "",
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 11
+        },
+        {
+          "group": "CONVST",
+          "symbol": "tSU_BSYCS",
+          "parameter": "Setup: BUSY falling to CS falling",
+          "test_conditions": "",
+          "min": 0,
+          "typ": "",
+          "max": "",
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 11
+        },
+        {
+          "group": "CONVST",
+          "symbol": "tSU_RSTCN",
+          "parameter": "Setup: RESET falling to first CONVST rising",
+          "test_conditions": "",
+          "min": 25,
+          "typ": "",
+          "max": "",
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 11
+        },
+        {
+          "group": "CONVST",
+          "symbol": "tPH_RST",
+          "parameter": "RESET pulse high time",
+          "test_conditions": "",
+          "min": 50,
+          "typ": "",
+          "max": "",
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 11
+        },
+        {
+          "group": "CONVST",
+          "symbol": "tD_CNAB",
+          "parameter": "Delay between rising edges of CONVSTA and CONVSTB",
+          "test_conditions": "",
+          "min": "",
+          "typ": "",
+          "max": 500,
+          "unit": "µs",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 11
+        }
+      ]
+    },
+    {
+      "section_id": "7.7",
+      "section_title": "Timing Requirements: Data Read Operation",
+      "global_conditions": "TA = –40°C to +125°C, typ TA = 25°C, AVDD = 5 V, 2.3 V ≤ DVDD ≤ 5.25 V, VREF = 2.5 V (internal), load = 20 pF, fSAMPLE = 200 kSPS",
+      "entries": [
+        {
+          "group": "READ",
+          "symbol": "tDZ_CNCS",
+          "parameter": "Delay: CONVST rising to CS falling (read during conv)",
+          "test_conditions": "",
+          "min": 10,
+          "typ": "",
+          "max": "",
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 11
+        },
+        {
+          "group": "READ",
+          "symbol": "tDZ_CSBSY",
+          "parameter": "Delay: CS rising to BUSY falling (end read during conv)",
+          "test_conditions": "",
+          "min": 40,
+          "typ": "",
+          "max": "",
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 11
+        },
+        {
+          "group": "READ",
+          "symbol": "tSU_BSYCS",
+          "parameter": "Setup: BUSY falling to CS falling (read after conv)",
+          "test_conditions": "",
+          "min": 0,
+          "typ": "",
+          "max": "",
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 11
+        },
+        {
+          "group": "READ",
+          "symbol": "tD_CSCN",
+          "parameter": "Delay: CS rising to CONVST rising (end read after conv)",
+          "test_conditions": "",
+          "min": 10,
+          "typ": "",
+          "max": "",
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 11
+        }
+      ]
+    },
+    {
+      "section_id": "7.8",
+      "section_title": "Timing Requirements: Parallel Tied",
+      "global_conditions": "TA = –40°C to +125°C, typ TA = 25°C, AVDD = 5 V, 2.3 V ≤ DVDD ≤ 5.25 V, VREF = 2.5 V (internal), load = 20 pF, fSAMPLE = 200 kSPS",
+      "entries": [
+        {
+          "group": "PAR_TIED",
+          "symbol": "tPH_CS/RD",
+          "parameter": "CS and RD high time",
+          "test_conditions": "",
+          "min": 15,
+          "typ": "",
+          "max": "",
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 11
+        },
+        {
+          "group": "PAR_TIED",
+          "symbol": "tPL_CS/RD",
+          "parameter": "CS and RD low time",
+          "test_conditions": "",
+          "min": 15,
+          "typ": "",
+          "max": "",
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 11
+        },
+        {
+          "group": "PAR_TIED",
+          "symbol": "tHT_RDDB/CSDB",
+          "parameter": "Hold: RD/CS rising to DB[15:0] invalid",
+          "test_conditions": "",
+          "min": 2.5,
+          "typ": "",
+          "max": "",
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 11
+        }
+      ]
+    },
+    {
+      "section_id": "7.9",
+      "section_title": "Timing Requirements: Parallel Separate",
+      "global_conditions": "TA = –40°C to +125°C, typ TA = 25°C, AVDD = 5 V, 2.3 V ≤ DVDD ≤ 5.25 V, VREF = 2.5 V (internal), load = 20 pF, fSAMPLE = 200 kSPS",
+      "entries": [
+        {
+          "group": "PAR_SEP",
+          "symbol": "tSU_CSRD",
+          "parameter": "Setup: CS falling to RD falling",
+          "test_conditions": "",
+          "min": 0,
+          "typ": "",
+          "max": "",
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 12
+        },
+        {
+          "group": "PAR_SEP",
+          "symbol": "tHT_RDCS",
+          "parameter": "Hold: RD rising to CS rising",
+          "test_conditions": "",
+          "min": 0,
+          "typ": "",
+          "max": "",
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 12
+        },
+        {
+          "group": "PAR_SEP",
+          "symbol": "tPL_RD",
+          "parameter": "RD low time",
+          "test_conditions": "",
+          "min": 15,
+          "typ": "",
+          "max": "",
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 12
+        },
+        {
+          "group": "PAR_SEP",
+          "symbol": "tPH_RD",
+          "parameter": "RD high time",
+          "test_conditions": "",
+          "min": 15,
+          "typ": "",
+          "max": "",
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 12
+        },
+        {
+          "group": "PAR_SEP",
+          "symbol": "tHT_CSDB",
+          "parameter": "Hold: CS rising to DB[15:0] invalid",
+          "test_conditions": "",
+          "min": 6,
+          "typ": "",
+          "max": "",
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 12
+        },
+        {
+          "group": "PAR_SEP",
+          "symbol": "tHT_RDDB",
+          "parameter": "Hold: RD rising to DB[15:0] invalid",
+          "test_conditions": "",
+          "min": 2.5,
+          "typ": "",
+          "max": "",
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 12
+        }
+      ]
+    },
+    {
+      "section_id": "7.10",
+      "section_title": "Timing Requirements: Serial",
+      "global_conditions": "TA = –40°C to +125°C, typ TA = 25°C, AVDD = 5 V, 2.3 V ≤ DVDD ≤ 5.25 V, VREF = 2.5 V (internal), load = 20 pF, fSAMPLE = 200 kSPS",
+      "entries": [
+        {
+          "group": "SERIAL",
+          "symbol": "tSCLK",
+          "parameter": "SCLK period",
+          "test_conditions": "",
+          "min": 50,
+          "typ": "",
+          "max": "",
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 12
+        },
+        {
+          "group": "SERIAL",
+          "symbol": "tPH_SCLK",
+          "parameter": "SCLK high time",
+          "test_conditions": "",
+          "min": 0.45,
+          "typ": "",
+          "max": 0.55,
+          "unit": "tSCLK",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 12
+        },
+        {
+          "group": "SERIAL",
+          "symbol": "tPL_SCLK",
+          "parameter": "SCLK low time",
+          "test_conditions": "",
+          "min": 0.45,
+          "typ": "",
+          "max": 0.55,
+          "unit": "tSCLK",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 12
+        },
+        {
+          "group": "SERIAL",
+          "symbol": "tHT_CKDO",
+          "parameter": "Hold: SCLK rising to DOUTA/B invalid",
+          "test_conditions": "",
+          "min": 7,
+          "typ": "",
+          "max": "",
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 12
+        },
+        {
+          "group": "SERIAL",
+          "symbol": "tSU_CSCK",
+          "parameter": "Setup: CS falling to first SCLK edge",
+          "test_conditions": "",
+          "min": 8,
+          "typ": "",
+          "max": "",
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 12
+        },
+        {
+          "group": "SERIAL",
+          "symbol": "tHT_CKCS",
+          "parameter": "Hold: last SCLK edge to CS high",
+          "test_conditions": "",
+          "min": 10,
+          "typ": "",
+          "max": "",
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 12
+        }
+      ]
+    },
+    {
+      "section_id": "7.12",
+      "section_title": "Timing Requirements: Oversampling",
+      "global_conditions": "TA = –40°C to +125°C, typ TA = 25°C, AVDD = 5 V, 2.3 V ≤ DVDD ≤ 5.25 V, VREF = 2.5 V (internal), load = 20 pF, fSAMPLE = 200 kSPS",
+      "entries": [
+        {
+          "group": "OSR",
+          "symbol": "tHT_OS",
+          "parameter": "Hold: BUSY falling to OSx",
+          "test_conditions": "",
+          "min": 20,
+          "typ": "",
+          "max": "",
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 12
+        },
+        {
+          "group": "OSR",
+          "symbol": "tSU_OS",
+          "parameter": "Setup: BUSY falling to OSx",
+          "test_conditions": "",
+          "min": 20,
+          "typ": "",
+          "max": "",
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 12
+        }
+      ]
+    },
+    {
+      "section_id": "7.13",
+      "section_title": "Timing Requirements: Exit Standby",
+      "global_conditions": "TA = –40°C to +125°C, typ TA = 25°C, AVDD = 5 V, 2.3 V ≤ DVDD ≤ 5.25 V, VREF = 2.5 V (internal), load = 20 pF, fSAMPLE = 200 kSPS",
+      "entries": [
+        {
+          "group": "STBY",
+          "symbol": "tD_STBYCN",
+          "parameter": "Delay: STBY rising to CONVST rising",
+          "test_conditions": "",
+          "min": 100,
+          "typ": "",
+          "max": "",
+          "unit": "µs",
+          "test_level": "",
+          "footnote_refs": [
+            "1"
+          ],
+          "page": 12
+        }
+      ]
+    },
+    {
+      "section_id": "7.14",
+      "section_title": "Timing Requirements: Exit Shutdown",
+      "global_conditions": "TA = –40°C to +125°C, typ TA = 25°C, AVDD = 5 V, 2.3 V ≤ DVDD ≤ 5.25 V, VREF = 2.5 V (internal), load = 20 pF, fSAMPLE = 200 kSPS",
+      "entries": [
+        {
+          "group": "SHUTDOWN",
+          "symbol": "tD_SDRST",
+          "parameter": "Delay: STBY rising to RESET rising (Internal ref)",
+          "test_conditions": "",
+          "min": 50,
+          "typ": "",
+          "max": "",
+          "unit": "ms",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 13
+        },
+        {
+          "group": "SHUTDOWN",
+          "symbol": "tD_SDRST",
+          "parameter": "Delay: STBY rising to RESET rising (External ref)",
+          "test_conditions": "",
+          "min": 13,
+          "typ": "",
+          "max": "",
+          "unit": "ms",
+          "test_level": "",
+          "footnote_refs": [
+            "1"
+          ],
+          "page": 13
+        },
+        {
+          "group": "SHUTDOWN",
+          "symbol": "tPH_RST",
+          "parameter": "RESET high time",
+          "test_conditions": "",
+          "min": 50,
+          "typ": "",
+          "max": "",
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 13
+        },
+        {
+          "group": "SHUTDOWN",
+          "symbol": "tD_RSTCN",
+          "parameter": "Delay: RESET falling to CONVST rising",
+          "test_conditions": "",
+          "min": 25,
+          "typ": "",
+          "max": "",
+          "unit": "µs",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 13
+        }
+      ]
+    },
+    {
+      "section_id": "7.15",
+      "section_title": "Switching Characteristics: CONVST",
+      "global_conditions": "TA = –40°C to +125°C, typ TA = 25°C, AVDD = 5 V, 2.3 V ≤ DVDD ≤ 5.25 V, VREF = 2.5 V (internal), load = 20 pF, fSAMPLE = 200 kSPS",
+      "entries": [
+        {
+          "group": "CYCLE",
+          "symbol": "tCYC",
+          "parameter": "ADC cycle time (par / dual-serial during conv)",
+          "test_conditions": "No OS",
+          "min": 5,
+          "typ": "",
+          "max": "",
+          "unit": "µs",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 13
+        },
+        {
+          "group": "CYCLE",
+          "symbol": "tCYC",
+          "parameter": "ADC cycle time (dual-serial after conv)",
+          "test_conditions": "No OS",
+          "min": 9.7,
+          "typ": "",
+          "max": "",
+          "unit": "µs",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 13
+        },
+        {
+          "group": "CYCLE",
+          "symbol": "tCYC",
+          "parameter": "ADC cycle time (single-serial after conv)",
+          "test_conditions": "No OS",
+          "min": 15,
+          "typ": "",
+          "max": "",
+          "unit": "µs",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 13
+        },
+        {
+          "group": "CONV_TIME",
+          "symbol": "tCONV",
+          "parameter": "Conversion time: BUSY high",
+          "test_conditions": "No OS",
+          "min": 3.7,
+          "typ": 3.8,
+          "max": 3.9,
+          "unit": "µs",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 13
+        },
+        {
+          "group": "CONV_TIME",
+          "symbol": "tCONV",
+          "parameter": "Conversion time: BUSY high",
+          "test_conditions": "OS = 2",
+          "min": 8.4,
+          "typ": "",
+          "max": 8.8,
+          "unit": "µs",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 13
+        },
+        {
+          "group": "CONV_TIME",
+          "symbol": "tCONV",
+          "parameter": "Conversion time: BUSY high",
+          "test_conditions": "OS = 4",
+          "min": 17.5,
+          "typ": "",
+          "max": 18.5,
+          "unit": "µs",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 13
+        },
+        {
+          "group": "CONV_TIME",
+          "symbol": "tCONV",
+          "parameter": "Conversion time: BUSY high",
+          "test_conditions": "OS = 8",
+          "min": 36,
+          "typ": "",
+          "max": 38,
+          "unit": "µs",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 13
+        },
+        {
+          "group": "CONV_TIME",
+          "symbol": "tCONV",
+          "parameter": "Conversion time: BUSY high",
+          "test_conditions": "OS = 16",
+          "min": 73,
+          "typ": "",
+          "max": 77,
+          "unit": "µs",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 13
+        },
+        {
+          "group": "CONV_TIME",
+          "symbol": "tCONV",
+          "parameter": "Conversion time: BUSY high",
+          "test_conditions": "OS = 32",
+          "min": 148,
+          "typ": "",
+          "max": 155,
+          "unit": "µs",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 13
+        },
+        {
+          "group": "CONV_TIME",
+          "symbol": "tCONV",
+          "parameter": "Conversion time: BUSY high",
+          "test_conditions": "OS = 64",
+          "min": 298,
+          "typ": "",
+          "max": 311,
+          "unit": "µs",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 13
+        },
+        {
+          "group": "DELAY",
+          "symbol": "tD_CNBSY",
+          "parameter": "Delay: trailing CONVST rising to BUSY rising",
+          "test_conditions": "",
+          "min": "",
+          "typ": "",
+          "max": 15,
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 13
+        }
+      ]
+    },
+    {
+      "section_id": "7.16",
+      "section_title": "Switching Characteristics: Parallel Tied",
+      "global_conditions": "TA = –40°C to +125°C, typ TA = 25°C, AVDD = 5 V, 2.3 V ≤ DVDD ≤ 5.25 V, VREF = 2.5 V (internal), load = 20 pF, fSAMPLE = 200 kSPS",
+      "entries": [
+        {
+          "group": "PAR_TIED",
+          "symbol": "tD_CSDB/RDDB",
+          "parameter": "Delay: CS/RD falling to DB[15:0] valid",
+          "test_conditions": "",
+          "min": "",
+          "typ": "",
+          "max": 12,
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 13
+        },
+        {
+          "group": "PAR_TIED",
+          "symbol": "tDHZ_CSDB/RDDB",
+          "parameter": "Delay: CS/RD rising to DB[15:0] tri-state",
+          "test_conditions": "",
+          "min": "",
+          "typ": "",
+          "max": 12,
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 13
+        }
+      ]
+    },
+    {
+      "section_id": "7.17",
+      "section_title": "Switching Characteristics: Parallel Separate",
+      "global_conditions": "TA = –40°C to +125°C, typ TA = 25°C, AVDD = 5 V, 2.3 V ≤ DVDD ≤ 5.25 V, VREF = 2.5 V (internal), load = 20 pF, fSAMPLE = 200 kSPS",
+      "entries": [
+        {
+          "group": "PAR_SEP",
+          "symbol": "tD_CSDB",
+          "parameter": "Delay: CS falling to DB[15:0] valid",
+          "test_conditions": "",
+          "min": "",
+          "typ": "",
+          "max": 12,
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 14
+        },
+        {
+          "group": "PAR_SEP",
+          "symbol": "tD_RDDB",
+          "parameter": "Delay: RD falling to new data on DB[15:0]",
+          "test_conditions": "",
+          "min": "",
+          "typ": "",
+          "max": 17,
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 14
+        }
+      ]
+    },
+    {
+      "section_id": "7.18",
+      "section_title": "Switching Characteristics: Serial",
+      "global_conditions": "TA = –40°C to +125°C, typ TA = 25°C, AVDD = 5 V, 2.3 V ≤ DVDD ≤ 5.25 V, VREF = 2.5 V (internal), load = 20 pF, fSAMPLE = 200 kSPS",
+      "entries": [
+        {
+          "group": "SERIAL",
+          "symbol": "tD_CSDO",
+          "parameter": "Delay: CS falling to DOUTA/B enable",
+          "test_conditions": "",
+          "min": "",
+          "typ": "",
+          "max": 12,
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 14
+        },
+        {
+          "group": "SERIAL",
+          "symbol": "tD_CKDO",
+          "parameter": "Delay: SCLK rising to valid DOUTA/B",
+          "test_conditions": "",
+          "min": "",
+          "typ": "",
+          "max": 15,
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 14
+        },
+        {
+          "group": "SERIAL",
+          "symbol": "tDZ_CSDO",
+          "parameter": "Delay: CS rising to DOUTA/B tri-state",
+          "test_conditions": "",
+          "min": "",
+          "typ": "",
+          "max": 12,
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 14
+        },
+        {
+          "group": "SERIAL",
+          "symbol": "tDZ_CKFD",
+          "parameter": "Delay: 16th SCLK falling to FRSTDATA falling",
+          "test_conditions": "",
+          "min": "",
+          "typ": "",
+          "max": 15,
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 14
+        }
+      ]
+    },
+    {
+      "section_id": "7.19",
+      "section_title": "Switching Characteristics: Byte Mode",
+      "global_conditions": "TA = –40°C to +125°C, typ TA = 25°C, AVDD = 5 V, 2.3 V ≤ DVDD ≤ 5.25 V, VREF = 2.5 V (internal), load = 20 pF, fSAMPLE = 200 kSPS",
+      "entries": [
+        {
+          "group": "BYTE",
+          "symbol": "tD_CSDB",
+          "parameter": "Delay: CS falling to DB[7:0] valid",
+          "test_conditions": "",
+          "min": "",
+          "typ": "",
+          "max": 12,
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 14
+        },
+        {
+          "group": "BYTE",
+          "symbol": "tD_RDDB",
+          "parameter": "Delay: RD falling to new data on DB[7:0]",
+          "test_conditions": "",
+          "min": "",
+          "typ": "",
+          "max": 17,
+          "unit": "ns",
+          "test_level": "",
+          "footnote_refs": [],
+          "page": 14
+        }
+      ]
+    }
+  ]
+}

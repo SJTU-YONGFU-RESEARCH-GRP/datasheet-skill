@@ -1,0 +1,70 @@
+{
+  "slug": "ads8588s",
+  "part_number": "ADS8588S",
+  "device_family": [
+    "ADS8588S",
+    "ADS8586S",
+    "ADS8584S",
+    "ADS8578S"
+  ],
+  "vendor": "Texas Instruments",
+  "document_id": "SBAS642A",
+  "revision": "A",
+  "published_date": "2016-12",
+  "revised_date": "2017-04",
+  "status": "PRODUCTION DATA",
+  "title": "16-Bit, High-Speed, 8-Channel, Simultaneous-Sampling ADC with Bipolar Inputs on a Single Supply",
+  "category": "ADC",
+  "sub_category": "SAR ADC / Integrated DAQ",
+  "page_count": 62,
+  "packages": [
+    {
+      "code": "PM",
+      "type": "LQFP",
+      "pin_count": 64,
+      "body_size_nom_mm": "10.00 x 10.00"
+    }
+  ],
+  "headline_specs": {
+    "resolution_bits": 16,
+    "channels": 8,
+    "max_sample_rate_ksps": 200,
+    "input_ranges_v": [
+      "±10",
+      "±5"
+    ],
+    "input_impedance_mohm": 1.0,
+    "avdd_v": {
+      "min": 4.75,
+      "nom": 5.0,
+      "max": 5.25
+    },
+    "dvdd_v": {
+      "min": 2.3,
+      "nom": 3.3,
+      "max": "AVDD"
+    },
+    "internal_vref_v": 2.5,
+    "dnl_typ_lsb": "±0.35",
+    "inl_typ_lsb": "±0.45",
+    "snr_osr16_10v_db": 96.4,
+    "thd_db": -114,
+    "offset_drift_max_ppm_c": 3,
+    "gain_drift_typ_ppm_c": 6,
+    "esd_hbm_analog_v": 7000,
+    "temp_range_c": {
+      "min": -40,
+      "max": 125
+    }
+  },
+  "applications": [
+    "Monitoring and Control for Power Grids",
+    "Protection Relays",
+    "Multi-Phase Motor Controls",
+    "Industrial Automation and Controls",
+    "Multichannel Data Acquisition Systems"
+  ],
+  "source_pdf": "datasheet.pdf",
+  "extraction_date": "2026-12-22",
+  "skill_version": "1.1.0"
+}

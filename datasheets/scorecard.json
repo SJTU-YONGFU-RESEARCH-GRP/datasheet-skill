@@ -1,0 +1,15 @@
+{
+  "bundle_count": 1,
+  "average_score": 100.0,
+  "bundles": [
+    {
+      "slug": "ads8588s",
+      "skill_version": "1.1.0",
+      "artifact_coverage": "25/25",
+      "specs_match_pct": 100.0,
+      "clipped_figures": 0,
+      "plot_issues": 0,
+      "score": 100.0
+    }
+  ]
+}

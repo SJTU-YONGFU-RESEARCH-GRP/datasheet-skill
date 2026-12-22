@@ -1,0 +1,80 @@
+{
+  "plots": [
+    {
+      "figure_id": "figure_12",
+      "title": "Input Impedance vs Temperature",
+      "source_image": "figures/figure_12.png",
+      "csv": "plot_data/figure_12_data.csv",
+      "verify_image": "plot_data/figure_12_verify.png",
+      "xlabel": "Free-Air Temperature (°C)",
+      "ylabel": "Input Impedance (MΩ)",
+      "xlim": [
+        -40,
+        125
+      ],
+      "ylim": [
+        0.95,
+        1.05
+      ],
+      "xscale": "linear",
+      "yscale": "linear",
+      "series": [
+        "±10 V",
+        "±5 V"
+      ],
+      "point_count": 129,
+      "method": "digitize_plot.py (RGB color-masked)",
+      "uncertainty_note": "±0.001 MΩ (legend box points y >= 1.00 filtered)"
+    },
+    {
+      "figure_id": "figure_15",
+      "title": "DNL for All Codes",
+      "source_image": "figures/figure_15.png",
+      "csv": "plot_data/figure_15_data.csv",
+      "verify_image": "plot_data/figure_15_verify.png",
+      "xlabel": "Codes (LSB) 2's Complement",
+      "ylabel": "Differential Nonlinearity (LSB)",
+      "xlim": [
+        -32768,
+        32767
+      ],
+      "ylim": [
+        -0.5,
+        0.5
+      ],
+      "xscale": "linear",
+      "yscale": "linear",
+      "series": [
+        "DNL"
+      ],
+      "point_count": 144,
+      "method": "digitize_plot.py (median trace envelope)",
+      "uncertainty_note": "±0.02 LSB"
+    },
+    {
+      "figure_id": "figure_17",
+      "title": "INL vs All Codes (±10 V)",
+      "source_image": "figures/figure_17.png",
+      "csv": "plot_data/figure_17_data.csv",
+      "verify_image": "plot_data/figure_17_verify.png",
+      "xlabel": "Codes (LSB) 2's Complement",
+      "ylabel": "Integral Nonlinearity (LSB)",
+      "xlim": [
+        -32768,
+        32767
+      ],
+      "ylim": [
+        -1.5,
+        1.5
+      ],
+      "xscale": "linear",
+      "yscale": "linear",
+      "series": [
+        "INL (±10 V)"
+      ],
+      "point_count": 143,
+      "method": "digitize_plot.py (median trace envelope)",
+      "uncertainty_note": "±0.05 LSB"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "bundle": "datasheets/ads8588s",
+  "page_count": 62,
+  "pins_check": {
+    "pin_count_actual": 64,
+    "pin_count_expected": 64,
+    "count_ok": true,
+    "duplicates": [],
+    "unmatched_pin_names": []
+  },
+  "specs_check": {
+    "total_rows": 144,
+    "checked_numeric_cells": 212,
+    "matched_cells": 212,
+    "match_rate_pct": 100.0,
+    "unmatched_cells": []
+  },
+  "figures_check": {
+    "checked_pngs": 74,
+    "possible_clipped_edges": []
+  },
+  "plot_data_check": {
+    "plots_checked": 3,
+    "issues": []
+  }
+}

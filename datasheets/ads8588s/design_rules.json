@@ -1,0 +1,74 @@
+{
+  "rules": [
+    {
+      "id": "R01",
+      "category": "REFERENCE",
+      "severity": "MANDATORY",
+      "rule": "REFCAPA (pin 44) and REFCAPB (pin 45) must be shorted together externally and decoupled to REFGND with a low-ESR 10-µF X7R 0603 ceramic capacitor.",
+      "page": 32
+    },
+    {
+      "id": "R02",
+      "category": "LAYOUT",
+      "severity": "RECOMMENDED",
+      "rule": "Avoid placing vias between REFCAPA/REFCAPB (or REFIN/REFOUT) pins and their 10-µF decoupling capacitors.",
+      "page": 52
+    },
+    {
+      "id": "R03",
+      "category": "REFERENCE",
+      "severity": "MANDATORY",
+      "rule": "Do not use REFIN/REFOUT or REFCAPA/B internal buffer outputs to drive external AC or DC loads directly.",
+      "page": 29
+    },
+    {
+      "id": "R04",
+      "category": "POWER",
+      "severity": "MANDATORY",
+      "rule": "REGCAP1 (pin 36) and REGCAP2 (pin 39) must each be decoupled separately to AGND with a 1-µF X7R 0603 ceramic capacitor.",
+      "page": 52
+    },
+    {
+      "id": "R05",
+      "category": "TIMING",
+      "severity": "MANDATORY",
+      "rule": "In oversampling mode (OSR > 1), CONVSTA and CONVSTB must be tied or driven together.",
+      "page": 35
+    },
+    {
+      "id": "R06",
+      "category": "TIMING",
+      "severity": "MANDATORY",
+      "rule": "When reading data during conversion, CS must rise at least tDZ_CSBSY = 40 ns before BUSY falls to avoid corrupting register updates.",
+      "page": 44
+    },
+    {
+      "id": "R07",
+      "category": "CONTROL",
+      "severity": "MANDATORY",
+      "rule": "Issue a RESET pulse after power-up and after exiting shutdown mode (after waiting 50 ms internal ref / 13 ms external ref).",
+      "page": 35
+    },
+    {
+      "id": "R08",
+      "category": "PROTECTION",
+      "severity": "MANDATORY",
+      "rule": "If analog input voltages can exceed ±15 V, add series resistance (e.g. 4.3 kΩ) to limit pin current within ±10 mA.",
+      "page": 48
+    },
+    {
+      "id": "R09",
+      "category": "PIN_STRAP",
+      "severity": "MANDATORY",
+      "rule": "In serial mode, tie unused DB[14:9] and DB[6:0] pins to DGND / logic low.",
+      "page": 37
+    },
+    {
+      "id": "R10",
+      "category": "ACCURACY",
+      "severity": "RECOMMENDED",
+      "rule": "Match external source resistance on AIN_nP with an equal resistance on AIN_nGND to cancel offset error drift.",
+      "page": 26
+    }
+  ]
+}

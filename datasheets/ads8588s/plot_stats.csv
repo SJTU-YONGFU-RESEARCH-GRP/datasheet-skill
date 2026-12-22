@@ -1,0 +1,9 @@
+figure_id,title,condition,mean_lsb,sigma_lsb,num_hits,page
+figure_13,DC Histogram of Codes (±10 V),"VIN = 0 V, No OS",-0.14,0.51,4096,18
+figure_14,DC Histogram of Codes (±5 V),"VIN = 0 V, No OS",-0.02,0.54,4096,18
+figure_72,DC Histogram for OSR2,OSR = 2,-0.52,0.47,,45
+figure_73,DC Histogram for OSR4,OSR = 4,-0.33,0.41,,45
+figure_74,DC Histogram for OSR8,OSR = 8,-0.49,0.36,,45
+figure_75,DC Histogram for OSR16,OSR = 16,-0.16,0.33,,45
+figure_76,DC Histogram for OSR32,OSR = 32,-0.11,0.32,,45
+figure_77,DC Histogram for OSR64,OSR = 64,-0.03,0.31,,45

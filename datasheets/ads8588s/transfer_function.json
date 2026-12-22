@@ -1,0 +1,29 @@
+{
+  "resolution_bits": 16,
+  "code_format": "binary twos complement",
+  "ranges": [
+    {
+      "name": "±10 V",
+      "range_pin": 1,
+      "pfs_v": 10.0,
+      "nfs_v": -10.0,
+      "fsr_v": 20.0,
+      "lsb_uv": 305.18,
+      "code_min_hex": "0x8000",
+      "code_zero_hex": "0x0000",
+      "code_max_hex": "0x7FFF"
+    },
+    {
+      "name": "±5 V",
+      "range_pin": 0,
+      "pfs_v": 5.0,
+      "nfs_v": -5.0,
+      "fsr_v": 10.0,
+      "lsb_uv": 152.59,
+      "code_min_hex": "0x8000",
+      "code_zero_hex": "0x0000",
+      "code_max_hex": "0x7FFF"
+    }
+  ],
+  "page": 33
+}
