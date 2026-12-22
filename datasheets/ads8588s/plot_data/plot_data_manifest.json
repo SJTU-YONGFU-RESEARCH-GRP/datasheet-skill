@@ -24,7 +24,7 @@
       ],
       "point_count": 129,
       "method": "digitize_plot.py (RGB color-masked)",
-      "uncertainty_note": "±0.001 MΩ (legend box points y >= 1.00 filtered)"
+      "uncertainty_note": "±0.001 MΩ (legend box filtered)"
     },
     {
       "figure_id": "figure_15",

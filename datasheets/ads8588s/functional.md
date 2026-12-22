@@ -6,8 +6,6 @@
 
 ![Functional Block Diagram](./figures/figure_functional_block.png)
 
-Each channel includes: input clamp (±15 V, 7-kV HBM ESD) → constant 1-MΩ resistive input → PGA → 3rd-order Butterworth anti-aliasing LPF (24 kHz for ±10 V, 16 kHz for ±5 V) → ADC driver → 16-bit SAR ADC.
-
 ![Front-End Circuit Schematic](./figures/figure_52.png)
 
 ## 2 ADC Transfer Function (Binary Twos Complement)
@@ -33,8 +31,6 @@ $$
 | `101` | 32 | 96.8 | 96.4 | 2.8 | 2.8 | 6.25 |
 | `110` | 64 | 97.1 | 96.9 | 1.4 | 1.4 | 3.125 |
 | `111` | Invalid | — | — | — | — | — |
-
-> **Mandatory rule:** Tie `CONVSTA` and `CONVSTB` together in oversampling mode. Printed DC histogram stats across OSR2–OSR64 are recorded in [plot_stats.csv](./plot_stats.csv).
 
 ## 4 Power-Down & Range Control (`STBY` / `RANGE`)
 

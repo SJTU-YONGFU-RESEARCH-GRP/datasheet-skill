@@ -1,7 +1,7 @@
 # ADS8588S — Engineering Summary
 
 > **Source:** [datasheet.pdf](./datasheet.pdf) (`SBAS642A`, Dec 2016 / Rev A Apr 2017, Production Data, Texas Instruments)
-> **Bundle:** [datasheet.md](./datasheet.md) · [application.md](./application.md) · [functional.md](./functional.md) · [timing.md](./timing.md) · [layout.md](./layout.md) · [equations.md](./equations.md) · [specs.csv](./specs.csv) · [pins.csv](./pins.csv) · [package.csv](./package.csv) · [bom.csv](./bom.csv) · [modes.csv](./modes.csv) · [plot_stats.csv](./plot_stats.csv) · [design_rules.json](./design_rules.json) · [plot_data/](./plot_data/)
+> **Bundle:** [datasheet.md](./datasheet.md) · [application.md](./application.md) · [functional.md](./functional.md) · [timing.md](./timing.md) · [layout.md](./layout.md) · [equations.md](./equations.md) · [specs.csv](./specs.csv) · [pins.csv](./pins.csv) · [package.csv](./package.csv) · [bom.csv](./bom.csv) · [modes.csv](./modes.csv) · [plot_stats.csv](./plot_stats.csv) · [design_rules.json](./design_rules.json) · [fidelity_report.json](./fidelity_report.json) · [plot_data/](./plot_data/)
 
 ## Overview
 

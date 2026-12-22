@@ -9,15 +9,12 @@ The ADS8588S enables high-precision simultaneous measurement of up to 8 analog s
 ## 2 Typical Application Circuits
 
 ### Figure 84 — 8-Channel DAQ for Power Automation
-
 ![8-Channel DAQ for Power Automation](./figures/figure_84.png)
 
 ### Figure 85 — Balanced Input RC Low-Pass Filter
-
 ![Input RC Low-Pass Filter](./figures/figure_85.png)
 
 ### Figure 86 — External Reference Circuit (`REF5025`)
-
 ![External Reference Circuit](./figures/figure_86.png)
 
 ## 3 Design Requirements
@@ -43,8 +40,6 @@ $$
 $$
 f_{-3\text{dB}} = \frac{1}{2\pi \times (R_1 + R_2) \times C_1} = \frac{1}{2\pi \times (4.3\text{ k}\Omega + 4.3\text{ k}\Omega) \times 5.6\text{ nF}} = 3.3\text{ kHz}
 $$
-
-   Matched source resistance on `AIN_nP` and `AIN_nGND` improves common-mode rejection and cancels offset error caused by input resistance; series resistors limit clamp current to within ±10 mA when inputs exceed ±15 V.
 
 3. **Measured 50-Hz Spectrum (`Figure 87`):**
 
