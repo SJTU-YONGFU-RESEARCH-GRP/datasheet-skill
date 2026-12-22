@@ -15,7 +15,7 @@ Each datasheet is processed through our **`research-analyze-datasheet`** skill u
 ## Repository Layout
 
 ```text
-datasheet-dataset/
+datasheet-skill/
 ├── README.md                                  # Project overview (this file)
 ├── LICENSE                                    # CC BY 4.0 license
 ├── .agents/skills/research-analyze-datasheet/ # Skill, schemas, templates & scripts
@@ -126,7 +126,7 @@ If you use this dataset or the `research-analyze-datasheet` skill in your resear
   title  = {Datasheet Dataset: Structured Multi-Artifact Semiconductor Datasheet Corpus},
   author = {{SJTU Yongfu Research Group}},
   year   = {2026},
-  url    = {https://github.com/SJTU-YONGFU-RESEARCH-GRP/datasheet-dataset}
+  url    = {https://github.com/SJTU-YONGFU-RESEARCH-GRP/datasheet-skill}
 }
 ```
 
