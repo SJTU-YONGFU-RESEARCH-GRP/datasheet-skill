@@ -2,7 +2,7 @@
 
 [![Vendor](https://img.shields.io/badge/Vendor-Texas_Instruments-CC0000.svg)](./datasheet.pdf)
 [![Doc ID](https://img.shields.io/badge/Doc_ID-SBAS642A-blue.svg)](./datasheet.pdf)
-[![Skill Version](https://img.shields.io/badge/skill-v1.1.0-informational.svg)](../../.agents/skills/research-analyze-datasheet/CHANGELOG.md)
+[![Skill Version](https://img.shields.io/badge/skill-v1.2.1-blue.svg)](../../.agents/skills/research-analyze-datasheet/CHANGELOG.md)
 [![Fidelity](https://img.shields.io/badge/fidelity-100%25_(212%2F212_specs)-brightgreen.svg)](./fidelity_report.json)
 
 **16-Bit, High-Speed, 8-Channel, Simultaneous-Sampling SAR ADC with Bipolar Inputs on a Single Supply** (`±10 V` / `±5 V`, `200 kSPS/ch`, `1-MΩ` input impedance, `64-pin LQFP PM`).
@@ -32,7 +32,7 @@
 | **RAG / QA / Audit** | [chunks.jsonl](./chunks.jsonl) · [audit_manifest.json](./audit_manifest.json) · [fidelity_report.json](./fidelity_report.json) |
 
 ### Visual, Table & Plot Assets
-- **Figures:** [figures/](./figures/) (`77` high-DPI crops + [figures_manifest.json](./figures/figures_manifest.json))
+- **Figures:** [figures/](./figures/) (`93` high-DPI crops, `90/90` numbered figures + [figures_manifest.json](./figures/figures_manifest.json))
 - **Tables:** [tables/](./tables/) (`13` table crops + CSV/MD sidecars + [tables_manifest.json](./tables/tables_manifest.json))
 - **Digitized Plots:** [plot_data/](./plot_data/) ([Fig. 12 `RIN` vs Temp](./plot_data/figure_12_data.csv), [Fig. 15 `DNL`](./plot_data/figure_15_data.csv), [Fig. 17 `INL`](./plot_data/figure_17_data.csv) + `*_verify.png` overlays)
 - **Source PDF:** [datasheet.pdf](./datasheet.pdf)
@@ -45,9 +45,7 @@
 | --- | --- |
 | `pins.csv` | `64/64` pins, `0` duplicates, `0` unmatched names |
 | `specs.csv` | `212/212` numeric cells matched cited PDF pages (`100.0%`) |
-| `figures/*.png` | `74` checked, `0` clipped edges |
+| `figures/*.png` | `93` checked (`90/90` numbered), `0` caption mismatches, `0` clipped edges |
 | `plot_data/*.csv` | `3` plots checked, `0` out-of-bounds issues |
 | `validate_datasheet.py --strict` | `PASS` |
 | `scorecard.py` | **`100.0 / 100`** |
-
-For full column schemas and usage examples, see [`.agents/skills/research-analyze-datasheet/README.md`](../../.agents/skills/research-analyze-datasheet/README.md).

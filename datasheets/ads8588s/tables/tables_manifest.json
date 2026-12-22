@@ -7,11 +7,11 @@
         4
       ],
       "image": "tables/table_01_family.png",
-      "csv": "",
-      "md": "",
+      "csv": "tables/table_01_family.csv",
+      "md": "tables/table_01_family.md",
       "continued": false,
       "needs_manual_review": false,
-      "notes": "Caption-aligned high-DPI crop from PDF vector render."
+      "notes": "Caption-aligned crop from PDF render."
     },
     {
       "id": "table_02_pins_p5",
@@ -20,11 +20,11 @@
         5
       ],
       "image": "tables/table_02_pins_p5.png",
-      "csv": "",
-      "md": "",
+      "csv": "tables/table_02_pins_p5.csv",
+      "md": "tables/table_02_pins_p5.md",
       "continued": true,
       "needs_manual_review": false,
-      "notes": "Caption-aligned high-DPI crop from PDF vector render."
+      "notes": "Caption-aligned crop from PDF render."
     },
     {
       "id": "table_03_abs_max",
@@ -33,11 +33,11 @@
         6
       ],
       "image": "tables/table_03_abs_max.png",
-      "csv": "",
-      "md": "",
+      "csv": "tables/table_03_abs_max.csv",
+      "md": "tables/table_03_abs_max.md",
       "continued": false,
       "needs_manual_review": false,
-      "notes": "Caption-aligned high-DPI crop from PDF vector render."
+      "notes": "Caption-aligned crop from PDF render."
     },
     {
       "id": "table_04_esd",
@@ -46,11 +46,11 @@
         7
       ],
       "image": "tables/table_04_esd.png",
-      "csv": "",
-      "md": "",
+      "csv": "tables/table_04_esd.csv",
+      "md": "tables/table_04_esd.md",
       "continued": false,
       "needs_manual_review": false,
-      "notes": "Caption-aligned high-DPI crop from PDF vector render."
+      "notes": "Caption-aligned crop from PDF render."
     },
     {
       "id": "table_05_rec_op",
@@ -59,11 +59,11 @@
         7
       ],
       "image": "tables/table_05_rec_op.png",
-      "csv": "",
-      "md": "",
+      "csv": "tables/table_05_rec_op.csv",
+      "md": "tables/table_05_rec_op.md",
       "continued": false,
       "needs_manual_review": false,
-      "notes": "Caption-aligned high-DPI crop from PDF vector render."
+      "notes": "Caption-aligned crop from PDF render."
     },
     {
       "id": "table_06_thermal",
@@ -72,11 +72,11 @@
         7
       ],
       "image": "tables/table_06_thermal.png",
-      "csv": "",
-      "md": "",
+      "csv": "tables/table_06_thermal.csv",
+      "md": "tables/table_06_thermal.md",
       "continued": false,
       "needs_manual_review": false,
-      "notes": "Caption-aligned high-DPI crop from PDF vector render."
+      "notes": "Caption-aligned crop from PDF render."
     },
     {
       "id": "table_07_elec_p8",
@@ -85,11 +85,11 @@
         8
       ],
       "image": "tables/table_07_elec_p8.png",
-      "csv": "",
-      "md": "",
+      "csv": "tables/table_07_elec_p8.csv",
+      "md": "tables/table_07_elec_p8.md",
       "continued": true,
       "needs_manual_review": false,
-      "notes": "Caption-aligned high-DPI crop from PDF vector render."
+      "notes": "Caption-aligned crop from PDF render."
     },
     {
       "id": "table_08_elec_p9",
@@ -98,11 +98,11 @@
         9
       ],
       "image": "tables/table_08_elec_p9.png",
-      "csv": "",
-      "md": "",
+      "csv": "tables/table_08_elec_p9.csv",
+      "md": "tables/table_08_elec_p9.md",
       "continued": true,
       "needs_manual_review": false,
-      "notes": "Caption-aligned high-DPI crop from PDF vector render."
+      "notes": "Caption-aligned crop from PDF render."
     },
     {
       "id": "table_09_elec_p10",
@@ -111,11 +111,11 @@
         10
       ],
       "image": "tables/table_09_elec_p10.png",
-      "csv": "",
-      "md": "",
+      "csv": "tables/table_09_elec_p10.csv",
+      "md": "tables/table_09_elec_p10.md",
       "continued": true,
       "needs_manual_review": false,
-      "notes": "Caption-aligned high-DPI crop from PDF vector render."
+      "notes": "Caption-aligned crop from PDF render."
     },
     {
       "id": "table_10_timing_p11",
@@ -124,11 +124,11 @@
         11
       ],
       "image": "tables/table_10_timing_p11.png",
-      "csv": "",
-      "md": "",
+      "csv": "tables/table_10_timing_p11.csv",
+      "md": "tables/table_10_timing_p11.md",
       "continued": true,
       "needs_manual_review": false,
-      "notes": "Caption-aligned high-DPI crop from PDF vector render."
+      "notes": "Caption-aligned crop from PDF render."
     },
     {
       "id": "table_11_addendum",
@@ -137,11 +137,11 @@
         55
       ],
       "image": "tables/table_11_addendum.png",
-      "csv": "",
-      "md": "",
+      "csv": "tables/table_11_addendum.csv",
+      "md": "tables/table_11_addendum.md",
       "continued": true,
       "needs_manual_review": false,
-      "notes": "Caption-aligned high-DPI crop from PDF vector render."
+      "notes": "Caption-aligned crop from PDF render."
     },
     {
       "id": "table_12_tape_reel",
@@ -150,11 +150,11 @@
         56
       ],
       "image": "tables/table_12_tape_reel.png",
-      "csv": "",
-      "md": "",
+      "csv": "tables/table_12_tape_reel.csv",
+      "md": "tables/table_12_tape_reel.md",
       "continued": true,
       "needs_manual_review": false,
-      "notes": "Caption-aligned high-DPI crop from PDF vector render."
+      "notes": "Caption-aligned crop from PDF render."
     },
     {
       "id": "table_13_tray",
@@ -163,11 +163,11 @@
         58
       ],
       "image": "tables/table_13_tray.png",
-      "csv": "",
-      "md": "",
+      "csv": "tables/table_13_tray.csv",
+      "md": "tables/table_13_tray.md",
       "continued": true,
       "needs_manual_review": false,
-      "notes": "Caption-aligned high-DPI crop from PDF vector render."
+      "notes": "Caption-aligned crop from PDF render."
     }
   ]
 }

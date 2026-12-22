@@ -16,8 +16,12 @@
     "unmatched_cells": []
   },
   "figures_check": {
-    "checked_pngs": 74,
-    "possible_clipped_edges": []
+    "checked_pngs": 93,
+    "possible_clipped_edges": [],
+    "pdf_numbered_figures": 90,
+    "extracted_numbered_figures": 90,
+    "missing_numbered_figures": [],
+    "caption_mismatches": []
   },
   "plot_data_check": {
     "plots_checked": 3,

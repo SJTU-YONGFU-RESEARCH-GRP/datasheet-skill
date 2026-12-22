@@ -4,7 +4,6 @@
       "id": "figure_00_simplified_block",
       "label": "Simplified Block Diagram",
       "title": "Simplified Block Diagram",
-      "section": "3",
       "page": 1,
       "type": "block_diagram",
       "file": "figures/figure_00_simplified_block.png",
@@ -14,1454 +13,1478 @@
         585,
         745
       ],
-      "dpi": 220,
-      "global_conditions": "",
-      "annotations": "",
-      "digitized_csv": ""
+      "dpi": 220
     },
     {
-      "id": "figure_pinout",
-      "label": "Pinout (PM Package)",
-      "title": "PM Package: ADS8588S 64-Pin LQFP Top View",
-      "section": "6",
-      "page": 4,
-      "type": "pinout",
-      "file": "figures/figure_pinout.png",
+      "id": "figure_01",
+      "num": 1,
+      "label": "Figure 1",
+      "title": "CONVST Control Timing Diagram",
+      "page": 15,
+      "type": "timing_diagram",
+      "file": "figures/figure_01.png",
       "bbox_pdf_pt": [
-        40,
-        210,
-        572,
-        690
+        194.5,
+        64.4,
+        453.0,
+        287.7
       ],
-      "dpi": 220,
-      "global_conditions": "",
-      "annotations": "",
-      "digitized_csv": ""
+      "dpi": 220
+    },
+    {
+      "id": "figure_02",
+      "num": 2,
+      "label": "Figure 2",
+      "title": "Data Read Operation Timing Diagram",
+      "page": 15,
+      "type": "timing_diagram",
+      "file": "figures/figure_02.png",
+      "bbox_pdf_pt": [
+        36.0,
+        286.7,
+        576.0,
+        505.2
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_03",
+      "num": 3,
+      "label": "Figure 3",
+      "title": "Parallel Data Read Operation, CS and RD Tied Together",
+      "page": 15,
+      "type": "plot",
+      "file": "figures/figure_03.png",
+      "bbox_pdf_pt": [
+        36.0,
+        504.2,
+        576.0,
+        680.4
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_04",
+      "num": 4,
+      "label": "Figure 4",
+      "title": "Parallel Data Read Operation, CS and RD Separate",
+      "page": 16,
+      "type": "plot",
+      "file": "figures/figure_04.png",
+      "bbox_pdf_pt": [
+        36.0,
+        64.0,
+        576.0,
+        255.7
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_05",
+      "num": 5,
+      "label": "Figure 5",
+      "title": "Serial Data Read Operation Timing Diagram",
+      "page": 16,
+      "type": "timing_diagram",
+      "file": "figures/figure_05.png",
+      "bbox_pdf_pt": [
+        36.0,
+        254.7,
+        576.0,
+        479.2
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_06",
+      "num": 6,
+      "label": "Figure 6",
+      "title": "Byte Mode Data Read Operation Timing Diagram",
+      "page": 16,
+      "type": "timing_diagram",
+      "file": "figures/figure_06.png",
+      "bbox_pdf_pt": [
+        36.0,
+        478.2,
+        576.0,
+        664.5
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_07",
+      "num": 7,
+      "label": "Figure 7",
+      "title": "Oversampling Mode Timing Diagram",
+      "page": 17,
+      "type": "timing_diagram",
+      "file": "figures/figure_07.png",
+      "bbox_pdf_pt": [
+        186.7,
+        117.5,
+        425.0,
+        220.7
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_08",
+      "num": 8,
+      "label": "Figure 8",
+      "title": "Exit Standby Mode Timing Diagram",
+      "page": 17,
+      "type": "timing_diagram",
+      "file": "figures/figure_08.png",
+      "bbox_pdf_pt": [
+        36.0,
+        219.7,
+        576.0,
+        366.2
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_09",
+      "num": 9,
+      "label": "Figure 9",
+      "title": "Exit Shutdown Mode Timing Diagram",
+      "page": 17,
+      "type": "timing_diagram",
+      "file": "figures/figure_09.png",
+      "bbox_pdf_pt": [
+        36.0,
+        365.2,
+        576.0,
+        547.7
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_10",
+      "num": 10,
+      "label": "Figure 10",
+      "title": "Analog Input Current vs Input Voltage Over Temperature (±10 V)",
+      "page": 18,
+      "type": "plot",
+      "file": "figures/figure_10.png",
+      "bbox_pdf_pt": [
+        36.0,
+        118.0,
+        304.0,
+        325.4
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_11",
+      "num": 11,
+      "label": "Figure 11",
+      "title": "Analog Input Current vs Input Voltage Over Temperature (±5 V)",
+      "page": 18,
+      "type": "plot",
+      "file": "figures/figure_11.png",
+      "bbox_pdf_pt": [
+        308.0,
+        117.6,
+        560.2,
+        325.4
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_12",
+      "num": 12,
+      "label": "Figure 12",
+      "title": "Input Impedance vs Temperature",
+      "page": 18,
+      "type": "plot",
+      "file": "figures/figure_12.png",
+      "bbox_pdf_pt": [
+        36.0,
+        327.4,
+        304.0,
+        517.3
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_13",
+      "num": 13,
+      "label": "Figure 13",
+      "title": "DC Histogram of Codes (±10 V)",
+      "page": 18,
+      "type": "histogram",
+      "file": "figures/figure_13.png",
+      "bbox_pdf_pt": [
+        308.0,
+        327.4,
+        564.6,
+        517.3
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_14",
+      "num": 14,
+      "label": "Figure 14",
+      "title": "DC Histogram of Codes (±5 V)",
+      "page": 18,
+      "type": "histogram",
+      "file": "figures/figure_14.png",
+      "bbox_pdf_pt": [
+        36.0,
+        519.3,
+        304.0,
+        709.2
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_15",
+      "num": 15,
+      "label": "Figure 15",
+      "title": "DNL for All Codes",
+      "page": 18,
+      "type": "plot",
+      "file": "figures/figure_15.png",
+      "bbox_pdf_pt": [
+        308.0,
+        519.3,
+        562.7,
+        709.2
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_16",
+      "num": 16,
+      "label": "Figure 16",
+      "title": "DNL vs Temperature",
+      "page": 19,
+      "type": "plot",
+      "file": "figures/figure_16.png",
+      "bbox_pdf_pt": [
+        36.0,
+        109.8,
+        304.0,
+        307.3
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_17",
+      "num": 17,
+      "label": "Figure 17",
+      "title": "INL vs All Codes (±10 V)",
+      "page": 19,
+      "type": "plot",
+      "file": "figures/figure_17.png",
+      "bbox_pdf_pt": [
+        308.0,
+        109.7,
+        562.7,
+        307.3
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_18",
+      "num": 18,
+      "label": "Figure 18",
+      "title": "INL vs All Codes (±5 V)",
+      "page": 19,
+      "type": "plot",
+      "file": "figures/figure_18.png",
+      "bbox_pdf_pt": [
+        36.0,
+        309.3,
+        304.0,
+        499.2
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_19",
+      "num": 19,
+      "label": "Figure 19",
+      "title": "INL vs Temperature (±10 V)",
+      "page": 19,
+      "type": "plot",
+      "file": "figures/figure_19.png",
+      "bbox_pdf_pt": [
+        308.0,
+        309.3,
+        562.7,
+        499.2
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_20",
+      "num": 20,
+      "label": "Figure 20",
+      "title": "INL vs Temperature (±5 V)",
+      "page": 19,
+      "type": "plot",
+      "file": "figures/figure_20.png",
+      "bbox_pdf_pt": [
+        36.0,
+        501.2,
+        304.0,
+        691.1
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_21",
+      "num": 21,
+      "label": "Figure 21",
+      "title": "Offset Error vs Temperature",
+      "page": 19,
+      "type": "plot",
+      "file": "figures/figure_21.png",
+      "bbox_pdf_pt": [
+        308.0,
+        501.2,
+        564.6,
+        691.1
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_22",
+      "num": 22,
+      "label": "Figure 22",
+      "title": "Offset Drift Histogram Distribution (±10 V)",
+      "page": 20,
+      "type": "histogram",
+      "file": "figures/figure_22.png",
+      "bbox_pdf_pt": [
+        36.0,
+        109.0,
+        304.0,
+        306.4
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_23",
+      "num": 23,
+      "label": "Figure 23",
+      "title": "Offset Error Across Channels vs Temperature (±10 V)",
+      "page": 20,
+      "type": "plot",
+      "file": "figures/figure_23.png",
+      "bbox_pdf_pt": [
+        308.0,
+        109.7,
+        564.6,
+        317.8
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_24",
+      "num": 24,
+      "label": "Figure 24",
+      "title": "Offset Drift Histogram Distribution (±5 V)",
+      "page": 20,
+      "type": "histogram",
+      "file": "figures/figure_24.png",
+      "bbox_pdf_pt": [
+        36.0,
+        311.3,
+        304.0,
+        508.8
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_25",
+      "num": 25,
+      "label": "Figure 25",
+      "title": "Offset Error Across Channels vs Temperature (±5 V)",
+      "page": 20,
+      "type": "plot",
+      "file": "figures/figure_25.png",
+      "bbox_pdf_pt": [
+        308.0,
+        319.8,
+        564.6,
+        520.2
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_26",
+      "num": 26,
+      "label": "Figure 26",
+      "title": "Gain Error vs Temperature",
+      "page": 20,
+      "type": "plot",
+      "file": "figures/figure_26.png",
+      "bbox_pdf_pt": [
+        36.0,
+        513.5,
+        304.0,
+        711.2
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_27",
+      "num": 27,
+      "label": "Figure 27",
+      "title": "Gain Error Drift Histogram Distribution (±10 V)",
+      "page": 20,
+      "type": "histogram",
+      "file": "figures/figure_27.png",
+      "bbox_pdf_pt": [
+        308.0,
+        522.2,
+        560.7,
+        711.2
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_28",
+      "num": 28,
+      "label": "Figure 28",
+      "title": "Gain Error Across Channels vs Temperature (±10 V)",
+      "page": 21,
+      "type": "plot",
+      "file": "figures/figure_28.png",
+      "bbox_pdf_pt": [
+        36.0,
+        109.0,
+        304.0,
+        316.9
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_29",
+      "num": 29,
+      "label": "Figure 29",
+      "title": "Gain Error Drift Histogram Distribution (±5 V)",
+      "page": 21,
+      "type": "histogram",
+      "file": "figures/figure_29.png",
+      "bbox_pdf_pt": [
+        308.0,
+        108.8,
+        560.7,
+        306.4
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_30",
+      "num": 30,
+      "label": "Figure 30",
+      "title": "Gain Error Across Channels vs Temperature (±5 V)",
+      "page": 21,
+      "type": "plot",
+      "file": "figures/figure_30.png",
+      "bbox_pdf_pt": [
+        36.0,
+        318.9,
+        304.0,
+        518.4
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_31",
+      "num": 31,
+      "label": "Figure 31",
+      "title": "Gain Error as a Function of External Source Resistance",
+      "page": 21,
+      "type": "plot",
+      "file": "figures/figure_31.png",
+      "bbox_pdf_pt": [
+        308.0,
+        310.6,
+        561.2,
+        518.8
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_32",
+      "num": 32,
+      "label": "Figure 32",
+      "title": "Typical FFT Plot (±10 V)",
+      "page": 21,
+      "type": "plot",
+      "file": "figures/figure_32.png",
+      "bbox_pdf_pt": [
+        36.0,
+        520.4,
+        304.0,
+        719.5
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_33",
+      "num": 33,
+      "label": "Figure 33",
+      "title": "Typical FFT Plot (±5 V)",
+      "page": 21,
+      "type": "plot",
+      "file": "figures/figure_33.png",
+      "bbox_pdf_pt": [
+        308.0,
+        520.8,
+        563.6,
+        719.5
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_34",
+      "num": 34,
+      "label": "Figure 34",
+      "title": "Typical FFT Plot for OSR 16x (±10 V)",
+      "page": 22,
+      "type": "plot",
+      "file": "figures/figure_34.png",
+      "bbox_pdf_pt": [
+        36.0,
+        108.9,
+        304.0,
+        315.2
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_35",
+      "num": 35,
+      "label": "Figure 35",
+      "title": "Typical FFT Plot for OSR 16x (±5 V)",
+      "page": 22,
+      "type": "plot",
+      "file": "figures/figure_35.png",
+      "bbox_pdf_pt": [
+        308.0,
+        109.1,
+        563.1,
+        315.2
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_36",
+      "num": 36,
+      "label": "Figure 36",
+      "title": "SNR vs Input Frequency for Different Input Ranges",
+      "page": 22,
+      "type": "plot",
+      "file": "figures/figure_36.png",
+      "bbox_pdf_pt": [
+        36.0,
+        317.2,
+        304.0,
+        517.1
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_37",
+      "num": 37,
+      "label": "Figure 37",
+      "title": "SNR vs Temperature for Different Input Ranges",
+      "page": 22,
+      "type": "plot",
+      "file": "figures/figure_37.png",
+      "bbox_pdf_pt": [
+        308.0,
+        317.2,
+        560.8,
+        507.1
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_38",
+      "num": 38,
+      "label": "Figure 38",
+      "title": "SNR vs Input Frequency for Different OSR (±10 V)",
+      "page": 22,
+      "type": "plot",
+      "file": "figures/figure_38.png",
+      "bbox_pdf_pt": [
+        36.0,
+        519.1,
+        304.0,
+        719.5
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_39",
+      "num": 39,
+      "label": "Figure 39",
+      "title": "SNR vs Input Frequency for Different OSR (±5 V)",
+      "page": 22,
+      "type": "plot",
+      "file": "figures/figure_39.png",
+      "bbox_pdf_pt": [
+        308.0,
+        511.4,
+        560.7,
+        719.5
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_40",
+      "num": 40,
+      "label": "Figure 40",
+      "title": "SINAD vs Input Frequency for Different Input Ranges",
+      "page": 23,
+      "type": "plot",
+      "file": "figures/figure_40.png",
+      "bbox_pdf_pt": [
+        36.0,
+        109.7,
+        304.0,
+        317.3
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_41",
+      "num": 41,
+      "label": "Figure 41",
+      "title": "SINAD vs Temperature for Different Input Ranges",
+      "page": 23,
+      "type": "plot",
+      "file": "figures/figure_41.png",
+      "bbox_pdf_pt": [
+        308.0,
+        108.8,
+        564.8,
+        306.4
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_42",
+      "num": 42,
+      "label": "Figure 42",
+      "title": "THD vs Input Frequency for Different Input Ranges",
+      "page": 23,
+      "type": "plot",
+      "file": "figures/figure_42.png",
+      "bbox_pdf_pt": [
+        36.0,
+        319.3,
+        304.0,
+        519.2
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_43",
+      "num": 43,
+      "label": "Figure 43",
+      "title": "THD vs Temperature for Different Input Ranges",
+      "page": 23,
+      "type": "plot",
+      "file": "figures/figure_43.png",
+      "bbox_pdf_pt": [
+        308.0,
+        311.2,
+        563.6,
+        509.2
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_44",
+      "num": 44,
+      "label": "Figure 44",
+      "title": "THD vs Input Frequency for Different Source Impedances (±10 V)",
+      "page": 23,
+      "type": "plot",
+      "file": "figures/figure_44.png",
+      "bbox_pdf_pt": [
+        36.0,
+        521.2,
+        304.0,
+        721.1
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_45",
+      "num": 45,
+      "label": "Figure 45",
+      "title": "THD vs Input Frequency for Different Source Impedances (±5 V)",
+      "page": 23,
+      "type": "plot",
+      "file": "figures/figure_45.png",
+      "bbox_pdf_pt": [
+        308.0,
+        513.2,
+        563.1,
+        721.1
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_46",
+      "num": 46,
+      "label": "Figure 46",
+      "title": "Isolation Crosstalk vs Noise Frequency (Inputs Within Range)",
+      "page": 24,
+      "type": "plot",
+      "file": "figures/figure_46.png",
+      "bbox_pdf_pt": [
+        36.0,
+        109.3,
+        304.0,
+        317.8
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_47",
+      "num": 47,
+      "label": "Figure 47",
+      "title": "Isolation Crosstalk vs Noise Frequency (Saturated Inputs)",
+      "page": 24,
+      "type": "plot",
+      "file": "figures/figure_47.png",
+      "bbox_pdf_pt": [
+        308.0,
+        109.3,
+        563.6,
+        316.4
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_48",
+      "num": 48,
+      "label": "Figure 48",
+      "title": "Analog Supply Current (Operational) vs Temperature",
+      "page": 24,
+      "type": "plot",
+      "file": "figures/figure_48.png",
+      "bbox_pdf_pt": [
+        36.0,
+        319.8,
+        304.0,
+        519.7
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_49",
+      "num": 49,
+      "label": "Figure 49",
+      "title": "Analog Supply Current (Static) vs Temperature (Sampling)",
+      "page": 24,
+      "type": "plot",
+      "file": "figures/figure_49.png",
+      "bbox_pdf_pt": [
+        308.0,
+        318.4,
+        563.6,
+        519.7
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_50",
+      "num": 50,
+      "label": "Figure 50",
+      "title": "Analog Supply Current vs Temperature (Standby)",
+      "page": 24,
+      "type": "plot",
+      "file": "figures/figure_50.png",
+      "bbox_pdf_pt": [
+        36.0,
+        521.7,
+        304.0,
+        721.2
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_51",
+      "num": 51,
+      "label": "Figure 51",
+      "title": "Analog Supply Current vs Temperature (Shutdown)",
+      "page": 24,
+      "type": "plot",
+      "file": "figures/figure_51.png",
+      "bbox_pdf_pt": [
+        308.0,
+        521.7,
+        560.2,
+        721.6
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_52",
+      "num": 52,
+      "label": "Figure 52",
+      "title": "Front-End Circuit Schematic for Each Analog Input Channel",
+      "page": 26,
+      "type": "schematic",
+      "file": "figures/figure_52.png",
+      "bbox_pdf_pt": [
+        62.0,
+        156.8,
+        549.8,
+        303.5
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_53",
+      "num": 53,
+      "label": "Figure 53",
+      "title": "I-V Curve for an Input Clamp Protection Circuit (AVDD = 5 V)",
+      "page": 27,
+      "type": "schematic",
+      "file": "figures/figure_53.png",
+      "bbox_pdf_pt": [
+        127.1,
+        93.4,
+        484.6,
+        286.7
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_54",
+      "num": 54,
+      "label": "Figure 54",
+      "title": "Matching Input Resistors on the Analog Inputs of Devices",
+      "page": 27,
+      "type": "plot",
+      "file": "figures/figure_54.png",
+      "bbox_pdf_pt": [
+        133.1,
+        374.0,
+        504.1,
+        534.1
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_55",
+      "num": 55,
+      "label": "Figure 55",
+      "title": "Third-Order LPF Magnitude Response",
+      "page": 28,
+      "type": "plot",
+      "file": "figures/figure_55.png",
+      "bbox_pdf_pt": [
+        36.0,
+        172.2,
+        304.0,
+        353.0
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_56",
+      "num": 56,
+      "label": "Figure 56",
+      "title": "Third-Order LPF Phase Response",
+      "page": 28,
+      "type": "plot",
+      "file": "figures/figure_56.png",
+      "bbox_pdf_pt": [
+        308.0,
+        172.0,
+        561.2,
+        353.0
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_57",
+      "num": 57,
+      "label": "Figure 57",
+      "title": "Device Connections for Using an Internal 2.5-V Reference",
+      "page": 29,
+      "type": "schematic",
+      "file": "figures/figure_57.png",
+      "bbox_pdf_pt": [
+        118.5,
+        437.4,
+        477.9,
+        701.3
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_58",
+      "num": 58,
+      "label": "Figure 58",
+      "title": "Internal Reference Accuracy at Room Temperature Histogram",
+      "page": 30,
+      "type": "histogram",
+      "file": "figures/figure_58.png",
+      "bbox_pdf_pt": [
+        123.9,
+        106.9,
+        487.9,
+        299.7
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_59",
+      "num": 59,
+      "label": "Figure 59",
+      "title": "Solder Heat Shift Distribution Histogram",
+      "page": 30,
+      "type": "histogram",
+      "file": "figures/figure_59.png",
+      "bbox_pdf_pt": [
+        174.9,
+        461.0,
+        436.7,
+        645.0
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_60",
+      "num": 60,
+      "label": "Figure 60",
+      "title": "Variation of Internal Reference Output (REFIN/REFOUT) vs Supply and Temperature",
+      "page": 31,
+      "type": "plot",
+      "file": "figures/figure_60.png",
+      "bbox_pdf_pt": [
+        71.3,
+        74.4,
+        540.2,
+        267.7
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_61",
+      "num": 61,
+      "label": "Figure 61",
+      "title": "Device Connections for Using an External 2.5-V Reference",
+      "page": 31,
+      "type": "schematic",
+      "file": "figures/figure_61.png",
+      "bbox_pdf_pt": [
+        69.0,
+        400.5,
+        526.0,
+        682.0
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_62",
+      "num": 62,
+      "label": "Figure 62",
+      "title": "Variation of Reference Buffer Output (REFCAPA, REFCAPB) Across Supply and Temperature",
+      "page": 32,
+      "type": "plot",
+      "file": "figures/figure_62.png",
+      "bbox_pdf_pt": [
+        36.0,
+        165.0,
+        304.0,
+        373.2
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_63",
+      "num": 63,
+      "label": "Figure 63",
+      "title": "Reference Buffer Temperature Drift Histogram",
+      "page": 32,
+      "type": "histogram",
+      "file": "figures/figure_63.png",
+      "bbox_pdf_pt": [
+        308.0,
+        164.6,
+        559.2,
+        362.3
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_64",
+      "num": 64,
+      "label": "Figure 64",
+      "title": "Multiple Devices Connected With an Internal Reference From One Device",
+      "page": 32,
+      "type": "plot",
+      "file": "figures/figure_64.png",
+      "bbox_pdf_pt": [
+        42.5,
+        491.1,
+        537.4,
+        655.4
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_65",
+      "num": 65,
+      "label": "Figure 65",
+      "title": "Multiple Devices Connected Using an External Reference",
+      "page": 33,
+      "type": "plot",
+      "file": "figures/figure_65.png",
+      "bbox_pdf_pt": [
+        83.0,
+        96.4,
+        496.9,
+        243.4
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_66",
+      "num": 66,
+      "label": "Figure 66",
+      "title": "16-Bit ADC Transfer Function (Twos Complement Binary Format)",
+      "page": 33,
+      "type": "plot",
+      "file": "figures/figure_66.png",
+      "bbox_pdf_pt": [
+        116.0,
+        579.7,
+        495.7,
+        649.6
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_67",
+      "num": 67,
+      "label": "Figure 67",
+      "title": "Simultaneous Sampling of All Input Channels in Parallel Interface Timing Diagram",
+      "page": 39,
+      "type": "timing_diagram",
+      "file": "figures/figure_67.png",
+      "bbox_pdf_pt": [
+        75.6,
+        329.5,
+        535.8,
+        379.8
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_68",
+      "num": 68,
+      "label": "Figure 68",
+      "title": "Simultaneous Sampling of All Input Channels in Parallel Interface Timing Diagram",
+      "page": 40,
+      "type": "timing_diagram",
+      "file": "figures/figure_68.png",
+      "bbox_pdf_pt": [
+        75.6,
+        419.9,
+        535.8,
+        470.2
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_69",
+      "num": 69,
+      "label": "Figure 69",
+      "title": "Data Read Back in the Serial Interface Using Either DOUTA or DOUTB Timing Diagram",
+      "page": 43,
+      "type": "timing_diagram",
+      "file": "figures/figure_69.png",
+      "bbox_pdf_pt": [
+        36.0,
+        64.0,
+        576.0,
+        380.1
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_70",
+      "num": 70,
+      "label": "Figure 70",
+      "title": "Data Read Back in the Serial Interface Using Both DOUTA and DOUTB Timing Diagram",
+      "page": 43,
+      "type": "timing_diagram",
+      "file": "figures/figure_70.png",
+      "bbox_pdf_pt": [
+        36.0,
+        379.1,
+        576.0,
+        679.6
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_71",
+      "num": 71,
+      "label": "Figure 71",
+      "title": "OSR Mode Operation Timing Diagram",
+      "page": 44,
+      "type": "timing_diagram",
+      "file": "figures/figure_71.png",
+      "bbox_pdf_pt": [
+        36.0,
+        64.0,
+        576.0,
+        512.4
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_72",
+      "num": 72,
+      "label": "Figure 72",
+      "title": "DC Histogram for OSR2",
+      "page": 45,
+      "type": "histogram",
+      "file": "figures/figure_72.png",
+      "bbox_pdf_pt": [
+        36.0,
+        115.2,
+        304.0,
+        313.3
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_73",
+      "num": 73,
+      "label": "Figure 73",
+      "title": "DC Histogram for OSR4",
+      "page": 45,
+      "type": "histogram",
+      "file": "figures/figure_73.png",
+      "bbox_pdf_pt": [
+        308.0,
+        115.2,
+        564.6,
+        313.3
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_74",
+      "num": 74,
+      "label": "Figure 74",
+      "title": "DC Histogram for OSR8",
+      "page": 45,
+      "type": "histogram",
+      "file": "figures/figure_74.png",
+      "bbox_pdf_pt": [
+        36.0,
+        315.3,
+        304.0,
+        509.4
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_75",
+      "num": 75,
+      "label": "Figure 75",
+      "title": "DC Histogram for OSR16",
+      "page": 45,
+      "type": "histogram",
+      "file": "figures/figure_75.png",
+      "bbox_pdf_pt": [
+        308.0,
+        315.3,
+        564.6,
+        509.4
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_76",
+      "num": 76,
+      "label": "Figure 76",
+      "title": "DC Histogram for OSR32",
+      "page": 45,
+      "type": "histogram",
+      "file": "figures/figure_76.png",
+      "bbox_pdf_pt": [
+        36.0,
+        511.4,
+        304.0,
+        705.5
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_77",
+      "num": 77,
+      "label": "Figure 77",
+      "title": "DC Histogram for OSR64",
+      "page": 45,
+      "type": "histogram",
+      "file": "figures/figure_77.png",
+      "bbox_pdf_pt": [
+        308.0,
+        511.4,
+        564.6,
+        705.5
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_78",
+      "num": 78,
+      "label": "Figure 78",
+      "title": "Digital Filter Response for OSR = 2",
+      "page": 46,
+      "type": "schematic",
+      "file": "figures/figure_78.png",
+      "bbox_pdf_pt": [
+        36.0,
+        126.0,
+        304.0,
+        323.4
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_79",
+      "num": 79,
+      "label": "Figure 79",
+      "title": "Digital Filter Response for OSR = 4",
+      "page": 46,
+      "type": "schematic",
+      "file": "figures/figure_79.png",
+      "bbox_pdf_pt": [
+        308.0,
+        126.0,
+        563.6,
+        323.4
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_80",
+      "num": 80,
+      "label": "Figure 80",
+      "title": "Digital Filter Response for OSR = 8",
+      "page": 46,
+      "type": "schematic",
+      "file": "figures/figure_80.png",
+      "bbox_pdf_pt": [
+        36.0,
+        325.4,
+        304.0,
+        518.6
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_81",
+      "num": 81,
+      "label": "Figure 81",
+      "title": "Digital Filter Response for OSR = 16",
+      "page": 46,
+      "type": "schematic",
+      "file": "figures/figure_81.png",
+      "bbox_pdf_pt": [
+        308.0,
+        325.4,
+        563.1,
+        518.6
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_82",
+      "num": 82,
+      "label": "Figure 82",
+      "title": "Digital Filter Response for OSR = 32",
+      "page": 46,
+      "type": "schematic",
+      "file": "figures/figure_82.png",
+      "bbox_pdf_pt": [
+        36.0,
+        520.6,
+        304.0,
+        713.8
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_83",
+      "num": 83,
+      "label": "Figure 83",
+      "title": "Digital Filter Response for OSR = 64",
+      "page": 46,
+      "type": "schematic",
+      "file": "figures/figure_83.png",
+      "bbox_pdf_pt": [
+        308.0,
+        520.6,
+        563.6,
+        713.8
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_84",
+      "num": 84,
+      "label": "Figure 84",
+      "title": "8-Channel DAQ for Power Automation Using the ADS8588S",
+      "page": 47,
+      "type": "plot",
+      "file": "figures/figure_84.png",
+      "bbox_pdf_pt": [
+        51.7,
+        438.1,
+        482.1,
+        720.3
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_85",
+      "num": 85,
+      "label": "Figure 85",
+      "title": "Input RC Low-Pass Filter",
+      "page": 48,
+      "type": "schematic",
+      "file": "figures/figure_85.png",
+      "bbox_pdf_pt": [
+        47.2,
+        544.0,
+        548.8,
+        734.9
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_86",
+      "num": 86,
+      "label": "Figure 86",
+      "title": "External Reference Circuit for the ADS8588S",
+      "page": 49,
+      "type": "schematic",
+      "file": "figures/figure_86.png",
+      "bbox_pdf_pt": [
+        118.6,
+        343.3,
+        533.3,
+        563.4
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_87",
+      "num": 87,
+      "label": "Figure 87",
+      "title": "Frequency Spectrum for a Sinusoidal ±10-V Signal at 50 Hz",
+      "page": 50,
+      "type": "plot",
+      "file": "figures/figure_87.png",
+      "bbox_pdf_pt": [
+        84.5,
+        186.7,
+        511.5,
+        500.0
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_88",
+      "num": 88,
+      "label": "Figure 88",
+      "title": "PSRR Across Frequency (With Decapacitor)",
+      "page": 51,
+      "type": "plot",
+      "file": "figures/figure_88.png",
+      "bbox_pdf_pt": [
+        156.0,
+        253.0,
+        444.0,
+        439.8
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_89",
+      "num": 89,
+      "label": "Figure 89",
+      "title": "Top Layer Layout",
+      "page": 53,
+      "type": "layout",
+      "file": "figures/figure_89.png",
+      "bbox_pdf_pt": [
+        36.0,
+        92.0,
+        575.0,
+        416.8
+      ],
+      "dpi": 220
+    },
+    {
+      "id": "figure_90",
+      "num": 90,
+      "label": "Figure 90",
+      "title": "Bottom Layer Layout",
+      "page": 53,
+      "type": "layout",
+      "file": "figures/figure_90.png",
+      "bbox_pdf_pt": [
+        36.0,
+        419.6,
+        576.0,
+        727.0
+      ],
+      "dpi": 220
     },
     {
       "id": "figure_functional_block",
       "label": "Functional Block Diagram",
       "title": "Functional Block Diagram",
-      "section": "8.2",
-      "page": 25,
+      "page": 2,
       "type": "block_diagram",
       "file": "figures/figure_functional_block.png",
       "bbox_pdf_pt": [
-        40,
+        36,
         295,
-        572,
+        576,
         745
       ],
-      "dpi": 220,
-      "global_conditions": "",
-      "annotations": "",
-      "digitized_csv": ""
+      "dpi": 220
     },
     {
-      "id": "figure_01",
-      "label": "Figure 1",
-      "title": "CONVST Control Timing Diagram",
-      "section": "7.6-7.19",
-      "page": 15,
-      "type": "timing_diagram",
-      "file": "figures/figure_01.png",
+      "id": "figure_pinout",
+      "label": "Pinout",
+      "title": "Package Pinout Top View",
+      "page": 4,
+      "type": "pinout",
+      "file": "figures/figure_pinout.png",
       "bbox_pdf_pt": [
-        40,
-        90,
-        572,
-        286
+        36,
+        200,
+        576,
+        695
       ],
-      "dpi": 220,
-      "global_conditions": "",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_02",
-      "label": "Figure 2",
-      "title": "Data Read Operation Timing Diagram",
-      "section": "7.6-7.19",
-      "page": 15,
-      "type": "timing_diagram",
-      "file": "figures/figure_02.png",
-      "bbox_pdf_pt": [
-        40,
-        295,
-        572,
-        504
-      ],
-      "dpi": 220,
-      "global_conditions": "",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_03",
-      "label": "Figure 3",
-      "title": "Parallel Data Read Operation, CS and RD Tied Together",
-      "section": "7.6-7.19",
-      "page": 15,
-      "type": "timing_diagram",
-      "file": "figures/figure_03.png",
-      "bbox_pdf_pt": [
-        40,
-        512,
-        572,
-        679
-      ],
-      "dpi": 220,
-      "global_conditions": "",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_04",
-      "label": "Figure 4",
-      "title": "Parallel Data Read Operation, CS and RD Separate",
-      "section": "7.6-7.19",
-      "page": 16,
-      "type": "timing_diagram",
-      "file": "figures/figure_04.png",
-      "bbox_pdf_pt": [
-        40,
-        82,
-        572,
-        255
-      ],
-      "dpi": 220,
-      "global_conditions": "",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_05",
-      "label": "Figure 5",
-      "title": "Serial Data Read Operation Timing Diagram",
-      "section": "7.6-7.19",
-      "page": 16,
-      "type": "timing_diagram",
-      "file": "figures/figure_05.png",
-      "bbox_pdf_pt": [
-        40,
-        265,
-        572,
-        478
-      ],
-      "dpi": 220,
-      "global_conditions": "",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_06",
-      "label": "Figure 6",
-      "title": "Byte Mode Data Read Operation Timing Diagram",
-      "section": "7.6-7.19",
-      "page": 16,
-      "type": "timing_diagram",
-      "file": "figures/figure_06.png",
-      "bbox_pdf_pt": [
-        40,
-        488,
-        572,
-        663
-      ],
-      "dpi": 220,
-      "global_conditions": "",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_07",
-      "label": "Figure 7",
-      "title": "Oversampling Mode Timing Diagram",
-      "section": "7.6-7.19",
-      "page": 17,
-      "type": "timing_diagram",
-      "file": "figures/figure_07.png",
-      "bbox_pdf_pt": [
-        40,
-        82,
-        572,
-        220
-      ],
-      "dpi": 220,
-      "global_conditions": "",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_08",
-      "label": "Figure 8",
-      "title": "Exit Standby Mode Timing Diagram",
-      "section": "7.6-7.19",
-      "page": 17,
-      "type": "timing_diagram",
-      "file": "figures/figure_08.png",
-      "bbox_pdf_pt": [
-        40,
-        228,
-        572,
-        365
-      ],
-      "dpi": 220,
-      "global_conditions": "",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_09",
-      "label": "Figure 9",
-      "title": "Exit Shutdown Mode Timing Diagram",
-      "section": "7.6-7.19",
-      "page": 17,
-      "type": "timing_diagram",
-      "file": "figures/figure_09.png",
-      "bbox_pdf_pt": [
-        40,
-        372,
-        572,
-        546
-      ],
-      "dpi": 220,
-      "global_conditions": "",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_10",
-      "label": "Figure 10",
-      "title": "Analog Input Current vs Input Voltage Over Temperature (±10 V)",
-      "section": "7.20",
-      "page": 18,
-      "type": "plot",
-      "file": "figures/figure_10.png",
-      "bbox_pdf_pt": [
-        46,
-        128,
-        304,
-        326
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_11",
-      "label": "Figure 11",
-      "title": "Analog Input Current vs Input Voltage Over Temperature (±5 V)",
-      "section": "7.20",
-      "page": 18,
-      "type": "plot",
-      "file": "figures/figure_11.png",
-      "bbox_pdf_pt": [
-        308,
-        128,
-        566,
-        326
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_12",
-      "label": "Figure 12",
-      "title": "Input Impedance vs Temperature",
-      "section": "7.20",
-      "page": 18,
-      "type": "plot",
-      "file": "figures/figure_12.png",
-      "bbox_pdf_pt": [
-        46,
-        328,
-        304,
-        526
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_13",
-      "label": "Figure 13",
-      "title": "DC Histogram of Codes (±10 V)",
-      "section": "7.20",
-      "page": 18,
-      "type": "histogram",
-      "file": "figures/figure_13.png",
-      "bbox_pdf_pt": [
-        308,
-        328,
-        566,
-        526
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_14",
-      "label": "Figure 14",
-      "title": "DC Histogram of Codes (±5 V)",
-      "section": "7.20",
-      "page": 18,
-      "type": "histogram",
-      "file": "figures/figure_14.png",
-      "bbox_pdf_pt": [
-        46,
-        528,
-        304,
-        720
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_15",
-      "label": "Figure 15",
-      "title": "DNL for All Codes",
-      "section": "7.20",
-      "page": 18,
-      "type": "plot",
-      "file": "figures/figure_15.png",
-      "bbox_pdf_pt": [
-        308,
-        528,
-        566,
-        720
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_16",
-      "label": "Figure 16",
-      "title": "DNL vs Temperature",
-      "section": "7.20",
-      "page": 19,
-      "type": "plot",
-      "file": "figures/figure_16.png",
-      "bbox_pdf_pt": [
-        46,
-        128,
-        304,
-        326
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_17",
-      "label": "Figure 17",
-      "title": "INL vs All Codes (±10 V)",
-      "section": "7.20",
-      "page": 19,
-      "type": "plot",
-      "file": "figures/figure_17.png",
-      "bbox_pdf_pt": [
-        308,
-        128,
-        566,
-        326
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_18",
-      "label": "Figure 18",
-      "title": "INL vs All Codes (±5 V)",
-      "section": "7.20",
-      "page": 19,
-      "type": "plot",
-      "file": "figures/figure_18.png",
-      "bbox_pdf_pt": [
-        46,
-        328,
-        304,
-        526
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_19",
-      "label": "Figure 19",
-      "title": "INL vs Temperature (±10 V)",
-      "section": "7.20",
-      "page": 19,
-      "type": "plot",
-      "file": "figures/figure_19.png",
-      "bbox_pdf_pt": [
-        308,
-        328,
-        566,
-        526
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_20",
-      "label": "Figure 20",
-      "title": "INL vs Temperature (±5 V)",
-      "section": "7.20",
-      "page": 19,
-      "type": "plot",
-      "file": "figures/figure_20.png",
-      "bbox_pdf_pt": [
-        46,
-        528,
-        304,
-        720
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_21",
-      "label": "Figure 21",
-      "title": "Offset Error vs Temperature",
-      "section": "7.20",
-      "page": 19,
-      "type": "plot",
-      "file": "figures/figure_21.png",
-      "bbox_pdf_pt": [
-        308,
-        528,
-        566,
-        720
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_22",
-      "label": "Figure 22",
-      "title": "Offset Drift Histogram Distribution (±10 V)",
-      "section": "7.20",
-      "page": 20,
-      "type": "histogram",
-      "file": "figures/figure_22.png",
-      "bbox_pdf_pt": [
-        46,
-        128,
-        304,
-        326
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_23",
-      "label": "Figure 23",
-      "title": "Offset Error Across Channels vs Temperature (±10 V)",
-      "section": "7.20",
-      "page": 20,
-      "type": "plot",
-      "file": "figures/figure_23.png",
-      "bbox_pdf_pt": [
-        308,
-        128,
-        566,
-        326
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_24",
-      "label": "Figure 24",
-      "title": "Offset Drift Histogram Distribution (±5 V)",
-      "section": "7.20",
-      "page": 20,
-      "type": "histogram",
-      "file": "figures/figure_24.png",
-      "bbox_pdf_pt": [
-        46,
-        328,
-        304,
-        526
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_25",
-      "label": "Figure 25",
-      "title": "Offset Error Across Channels vs Temperature (±5 V)",
-      "section": "7.20",
-      "page": 20,
-      "type": "plot",
-      "file": "figures/figure_25.png",
-      "bbox_pdf_pt": [
-        308,
-        328,
-        566,
-        526
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_26",
-      "label": "Figure 26",
-      "title": "Gain Error vs Temperature",
-      "section": "7.20",
-      "page": 20,
-      "type": "plot",
-      "file": "figures/figure_26.png",
-      "bbox_pdf_pt": [
-        46,
-        528,
-        304,
-        720
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_27",
-      "label": "Figure 27",
-      "title": "Gain Error Drift Histogram Distribution (±10 V)",
-      "section": "7.20",
-      "page": 20,
-      "type": "histogram",
-      "file": "figures/figure_27.png",
-      "bbox_pdf_pt": [
-        308,
-        528,
-        566,
-        720
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_28",
-      "label": "Figure 28",
-      "title": "Gain Error Drift Histogram Distribution (±5 V)",
-      "section": "7.20",
-      "page": 21,
-      "type": "histogram",
-      "file": "figures/figure_28.png",
-      "bbox_pdf_pt": [
-        46,
-        128,
-        304,
-        326
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_29",
-      "label": "Figure 29",
-      "title": "Gain Error Across Channels vs Temperature (±10 V)",
-      "section": "7.20",
-      "page": 21,
-      "type": "plot",
-      "file": "figures/figure_29.png",
-      "bbox_pdf_pt": [
-        308,
-        128,
-        566,
-        326
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_30",
-      "label": "Figure 30",
-      "title": "Gain Error Across Channels vs Temperature (±5 V)",
-      "section": "7.20",
-      "page": 21,
-      "type": "plot",
-      "file": "figures/figure_30.png",
-      "bbox_pdf_pt": [
-        46,
-        328,
-        304,
-        526
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_31",
-      "label": "Figure 31",
-      "title": "SNR vs Temperature",
-      "section": "7.20",
-      "page": 21,
-      "type": "plot",
-      "file": "figures/figure_31.png",
-      "bbox_pdf_pt": [
-        308,
-        328,
-        566,
-        526
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_32",
-      "label": "Figure 32",
-      "title": "SINAD vs Temperature",
-      "section": "7.20",
-      "page": 21,
-      "type": "plot",
-      "file": "figures/figure_32.png",
-      "bbox_pdf_pt": [
-        46,
-        528,
-        304,
-        720
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_33",
-      "label": "Figure 33",
-      "title": "THD vs Temperature",
-      "section": "7.20",
-      "page": 21,
-      "type": "plot",
-      "file": "figures/figure_33.png",
-      "bbox_pdf_pt": [
-        308,
-        528,
-        566,
-        720
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_34",
-      "label": "Figure 34",
-      "title": "SFDR vs Temperature",
-      "section": "7.20",
-      "page": 22,
-      "type": "plot",
-      "file": "figures/figure_34.png",
-      "bbox_pdf_pt": [
-        46,
-        128,
-        304,
-        326
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_35",
-      "label": "Figure 35",
-      "title": "SNR vs Input Frequency",
-      "section": "7.20",
-      "page": 22,
-      "type": "plot",
-      "file": "figures/figure_35.png",
-      "bbox_pdf_pt": [
-        308,
-        128,
-        566,
-        326
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_36",
-      "label": "Figure 36",
-      "title": "SINAD vs Input Frequency",
-      "section": "7.20",
-      "page": 22,
-      "type": "plot",
-      "file": "figures/figure_36.png",
-      "bbox_pdf_pt": [
-        46,
-        328,
-        304,
-        526
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_37",
-      "label": "Figure 37",
-      "title": "THD vs Input Frequency",
-      "section": "7.20",
-      "page": 22,
-      "type": "plot",
-      "file": "figures/figure_37.png",
-      "bbox_pdf_pt": [
-        308,
-        328,
-        566,
-        526
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_38",
-      "label": "Figure 38",
-      "title": "SFDR vs Input Frequency",
-      "section": "7.20",
-      "page": 22,
-      "type": "plot",
-      "file": "figures/figure_38.png",
-      "bbox_pdf_pt": [
-        46,
-        528,
-        304,
-        720
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_39",
-      "label": "Figure 39",
-      "title": "SNR vs Supply Voltage",
-      "section": "7.20",
-      "page": 22,
-      "type": "plot",
-      "file": "figures/figure_39.png",
-      "bbox_pdf_pt": [
-        308,
-        528,
-        566,
-        720
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_40",
-      "label": "Figure 40",
-      "title": "THD vs Supply Voltage",
-      "section": "7.20",
-      "page": 23,
-      "type": "plot",
-      "file": "figures/figure_40.png",
-      "bbox_pdf_pt": [
-        46,
-        128,
-        304,
-        326
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_41",
-      "label": "Figure 41",
-      "title": "FFT Plot (±10 V, 1 kHz)",
-      "section": "7.20",
-      "page": 23,
-      "type": "plot",
-      "file": "figures/figure_41.png",
-      "bbox_pdf_pt": [
-        308,
-        128,
-        566,
-        326
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_42",
-      "label": "Figure 42",
-      "title": "FFT Plot (±5 V, 1 kHz)",
-      "section": "7.20",
-      "page": 23,
-      "type": "plot",
-      "file": "figures/figure_42.png",
-      "bbox_pdf_pt": [
-        46,
-        328,
-        304,
-        526
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_43",
-      "label": "Figure 43",
-      "title": "CMRR vs Input Frequency",
-      "section": "7.20",
-      "page": 23,
-      "type": "plot",
-      "file": "figures/figure_43.png",
-      "bbox_pdf_pt": [
-        308,
-        328,
-        566,
-        526
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_44",
-      "label": "Figure 44",
-      "title": "Crosstalk vs Frequency",
-      "section": "7.20",
-      "page": 23,
-      "type": "plot",
-      "file": "figures/figure_44.png",
-      "bbox_pdf_pt": [
-        46,
-        528,
-        304,
-        720
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_45",
-      "label": "Figure 45",
-      "title": "Internal Reference Voltage vs Temperature",
-      "section": "7.20",
-      "page": 23,
-      "type": "plot",
-      "file": "figures/figure_45.png",
-      "bbox_pdf_pt": [
-        308,
-        528,
-        566,
-        720
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_46",
-      "label": "Figure 46",
-      "title": "Internal Reference Buffer Output Voltage vs Temperature",
-      "section": "7.20",
-      "page": 24,
-      "type": "plot",
-      "file": "figures/figure_46.png",
-      "bbox_pdf_pt": [
-        46,
-        128,
-        304,
-        326
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_47",
-      "label": "Figure 47",
-      "title": "Supply Current vs Temperature (Operational)",
-      "section": "7.20",
-      "page": 24,
-      "type": "plot",
-      "file": "figures/figure_47.png",
-      "bbox_pdf_pt": [
-        308,
-        128,
-        566,
-        326
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_48",
-      "label": "Figure 48",
-      "title": "Supply Current vs Temperature (Static)",
-      "section": "7.20",
-      "page": 24,
-      "type": "plot",
-      "file": "figures/figure_48.png",
-      "bbox_pdf_pt": [
-        46,
-        328,
-        304,
-        526
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_49",
-      "label": "Figure 49",
-      "title": "Supply Current vs Temperature (Standby)",
-      "section": "7.20",
-      "page": 24,
-      "type": "plot",
-      "file": "figures/figure_49.png",
-      "bbox_pdf_pt": [
-        308,
-        328,
-        566,
-        526
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_50",
-      "label": "Figure 50",
-      "title": "Supply Current vs Temperature (Shutdown)",
-      "section": "7.20",
-      "page": 24,
-      "type": "plot",
-      "file": "figures/figure_50.png",
-      "bbox_pdf_pt": [
-        46,
-        528,
-        304,
-        720
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_51",
-      "label": "Figure 51",
-      "title": "Supply Current vs Sampling Rate",
-      "section": "7.20",
-      "page": 24,
-      "type": "plot",
-      "file": "figures/figure_51.png",
-      "bbox_pdf_pt": [
-        308,
-        528,
-        566,
-        720
-      ],
-      "dpi": 220,
-      "global_conditions": "TA = 25°C, AVDD = 5 V, DVDD = 3 V, internal reference VREF = 2.5 V, and fS = 200 kSPS per channel (unless otherwise noted)",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_52",
-      "label": "Figure 52",
-      "title": "Front-End Circuit Schematic for Each Analog Input Channel",
-      "section": "8.3.1",
-      "page": 26,
-      "type": "schematic",
-      "file": "figures/figure_52.png",
-      "bbox_pdf_pt": [
-        50,
-        130,
-        562,
-        260
-      ],
-      "dpi": 220,
-      "global_conditions": "",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_72",
-      "label": "Figure 72",
-      "title": "DC Histogram for OSR2",
-      "section": "8.4.2.4",
-      "page": 45,
-      "type": "histogram",
-      "file": "figures/figure_72.png",
-      "bbox_pdf_pt": [
-        46,
-        128,
-        304,
-        326
-      ],
-      "dpi": 200,
-      "global_conditions": "",
-      "annotations": "Mean = –0.52, sigma = 0.47",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_73",
-      "label": "Figure 73",
-      "title": "DC Histogram for OSR4",
-      "section": "8.4.2.4",
-      "page": 45,
-      "type": "histogram",
-      "file": "figures/figure_73.png",
-      "bbox_pdf_pt": [
-        308,
-        128,
-        566,
-        326
-      ],
-      "dpi": 200,
-      "global_conditions": "",
-      "annotations": "Mean = –0.33, sigma = 0.41",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_74",
-      "label": "Figure 74",
-      "title": "DC Histogram for OSR8",
-      "section": "8.4.2.4",
-      "page": 45,
-      "type": "histogram",
-      "file": "figures/figure_74.png",
-      "bbox_pdf_pt": [
-        46,
-        328,
-        304,
-        526
-      ],
-      "dpi": 200,
-      "global_conditions": "",
-      "annotations": "Mean = –0.49, sigma = 0.36",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_75",
-      "label": "Figure 75",
-      "title": "DC Histogram for OSR16",
-      "section": "8.4.2.4",
-      "page": 45,
-      "type": "histogram",
-      "file": "figures/figure_75.png",
-      "bbox_pdf_pt": [
-        308,
-        328,
-        566,
-        526
-      ],
-      "dpi": 200,
-      "global_conditions": "",
-      "annotations": "Mean = –0.16, sigma = 0.33",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_76",
-      "label": "Figure 76",
-      "title": "DC Histogram for OSR32",
-      "section": "8.4.2.4",
-      "page": 45,
-      "type": "histogram",
-      "file": "figures/figure_76.png",
-      "bbox_pdf_pt": [
-        46,
-        528,
-        304,
-        720
-      ],
-      "dpi": 200,
-      "global_conditions": "",
-      "annotations": "Mean = –0.11, sigma = 0.32",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_77",
-      "label": "Figure 77",
-      "title": "DC Histogram for OSR64",
-      "section": "8.4.2.4",
-      "page": 45,
-      "type": "histogram",
-      "file": "figures/figure_77.png",
-      "bbox_pdf_pt": [
-        308,
-        528,
-        566,
-        720
-      ],
-      "dpi": 200,
-      "global_conditions": "",
-      "annotations": "Mean = –0.03, sigma = 0.31",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_78",
-      "label": "Figure 78",
-      "title": "Digital Filter Response for OSR = 2",
-      "section": "8.4.2.4",
-      "page": 46,
-      "type": "plot",
-      "file": "figures/figure_78.png",
-      "bbox_pdf_pt": [
-        46,
-        128,
-        304,
-        326
-      ],
-      "dpi": 200,
-      "global_conditions": "AVDD = 5 V, DVDD = 5 V, TA = 25°C, input range = ±10 V",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_79",
-      "label": "Figure 79",
-      "title": "Digital Filter Response for OSR = 4",
-      "section": "8.4.2.4",
-      "page": 46,
-      "type": "plot",
-      "file": "figures/figure_79.png",
-      "bbox_pdf_pt": [
-        308,
-        128,
-        566,
-        326
-      ],
-      "dpi": 200,
-      "global_conditions": "AVDD = 5 V, DVDD = 5 V, TA = 25°C, input range = ±10 V",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_80",
-      "label": "Figure 80",
-      "title": "Digital Filter Response for OSR = 8",
-      "section": "8.4.2.4",
-      "page": 46,
-      "type": "plot",
-      "file": "figures/figure_80.png",
-      "bbox_pdf_pt": [
-        46,
-        328,
-        304,
-        526
-      ],
-      "dpi": 200,
-      "global_conditions": "AVDD = 5 V, DVDD = 5 V, TA = 25°C, input range = ±10 V",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_81",
-      "label": "Figure 81",
-      "title": "Digital Filter Response for OSR = 16",
-      "section": "8.4.2.4",
-      "page": 46,
-      "type": "plot",
-      "file": "figures/figure_81.png",
-      "bbox_pdf_pt": [
-        308,
-        328,
-        566,
-        526
-      ],
-      "dpi": 200,
-      "global_conditions": "AVDD = 5 V, DVDD = 5 V, TA = 25°C, input range = ±10 V",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_82",
-      "label": "Figure 82",
-      "title": "Digital Filter Response for OSR = 32",
-      "section": "8.4.2.4",
-      "page": 46,
-      "type": "plot",
-      "file": "figures/figure_82.png",
-      "bbox_pdf_pt": [
-        46,
-        528,
-        304,
-        720
-      ],
-      "dpi": 200,
-      "global_conditions": "AVDD = 5 V, DVDD = 5 V, TA = 25°C, input range = ±10 V",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_83",
-      "label": "Figure 83",
-      "title": "Digital Filter Response for OSR = 64",
-      "section": "8.4.2.4",
-      "page": 46,
-      "type": "plot",
-      "file": "figures/figure_83.png",
-      "bbox_pdf_pt": [
-        308,
-        528,
-        566,
-        720
-      ],
-      "dpi": 200,
-      "global_conditions": "AVDD = 5 V, DVDD = 5 V, TA = 25°C, input range = ±10 V",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_84",
-      "label": "Figure 84",
-      "title": "8-Channel DAQ for Power Automation Using the ADS8588S",
-      "section": "9.2.1",
-      "page": 47,
-      "type": "schematic",
-      "file": "figures/figure_84.png",
-      "bbox_pdf_pt": [
-        40,
-        290,
-        572,
-        725
-      ],
-      "dpi": 220,
-      "global_conditions": "",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_85",
-      "label": "Figure 85",
-      "title": "Input RC Low-Pass Filter",
-      "section": "9.2.1.2",
-      "page": 48,
-      "type": "schematic",
-      "file": "figures/figure_85.png",
-      "bbox_pdf_pt": [
-        60,
-        490,
-        552,
-        735
-      ],
-      "dpi": 220,
-      "global_conditions": "",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_86",
-      "label": "Figure 86",
-      "title": "External Reference Circuit for the ADS8588S",
-      "section": "9.2.1.2",
-      "page": 49,
-      "type": "schematic",
-      "file": "figures/figure_86.png",
-      "bbox_pdf_pt": [
-        60,
-        340,
-        552,
-        565
-      ],
-      "dpi": 220,
-      "global_conditions": "",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_87",
-      "label": "Figure 87",
-      "title": "Frequency Spectrum for a Sinusoidal ±10-V Signal at 50 Hz",
-      "section": "9.2.1.3",
-      "page": 50,
-      "type": "plot",
-      "file": "figures/figure_87.png",
-      "bbox_pdf_pt": [
-        60,
-        230,
-        552,
-        505
-      ],
-      "dpi": 220,
-      "global_conditions": "",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_88",
-      "label": "Figure 88",
-      "title": "PSRR Across Frequency (With Decapacitor)",
-      "section": "10",
-      "page": 51,
-      "type": "plot",
-      "file": "figures/figure_88.png",
-      "bbox_pdf_pt": [
-        60,
-        210,
-        552,
-        445
-      ],
-      "dpi": 220,
-      "global_conditions": "",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_89",
-      "label": "Figure 89",
-      "title": "Top Layer Layout",
-      "section": "11.2",
-      "page": 53,
-      "type": "layout",
-      "file": "figures/figure_89.png",
-      "bbox_pdf_pt": [
-        60,
-        95,
-        552,
-        420
-      ],
-      "dpi": 220,
-      "global_conditions": "",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_90",
-      "label": "Figure 90",
-      "title": "Bottom Layer Layout",
-      "section": "11.2",
-      "page": 53,
-      "type": "layout",
-      "file": "figures/figure_90.png",
-      "bbox_pdf_pt": [
-        60,
-        425,
-        552,
-        730
-      ],
-      "dpi": 220,
-      "global_conditions": "",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_mechanical_outline",
-      "label": "Package Outline (PM)",
-      "title": "PM (S-PQFP-G64) Plastic Quad Flatpack Outline",
-      "section": "13",
-      "page": 59,
-      "type": "mechanical",
-      "file": "figures/figure_mechanical_outline.png",
-      "bbox_pdf_pt": [
-        30,
-        30,
-        582,
-        760
-      ],
-      "dpi": 180,
-      "global_conditions": "",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_land_pattern",
-      "label": "Example Board Layout (PM)",
-      "title": "PM (S-PQFP-G64) Recommended Land Pattern",
-      "section": "13",
-      "page": 60,
-      "type": "mechanical",
-      "file": "figures/figure_land_pattern.png",
-      "bbox_pdf_pt": [
-        30,
-        30,
-        582,
-        760
-      ],
-      "dpi": 180,
-      "global_conditions": "",
-      "annotations": "",
-      "digitized_csv": ""
-    },
-    {
-      "id": "figure_stencil_design",
-      "label": "Example Stencil Design (PM)",
-      "title": "PM (S-PQFP-G64) Example Stencil Design",
-      "section": "13",
-      "page": 61,
-      "type": "mechanical",
-      "file": "figures/figure_stencil_design.png",
-      "bbox_pdf_pt": [
-        30,
-        30,
-        582,
-        760
-      ],
-      "dpi": 180,
-      "global_conditions": "",
-      "annotations": "",
-      "digitized_csv": ""
+      "dpi": 220
     }
-  ]
+  ],
+  "numbered_count": 90
 }

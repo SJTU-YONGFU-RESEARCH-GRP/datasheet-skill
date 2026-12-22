@@ -72,7 +72,7 @@
       "series": [
         "INL (±10 V)"
       ],
-      "point_count": 143,
+      "point_count": 144,
       "method": "digitize_plot.py (median trace envelope)",
       "uncertainty_note": "±0.05 LSB"
     }
