@@ -1,0 +1,4 @@
+[submodule ".agents/skills/research-analyze-datasheet"]
+	path = .agents/skills/research-analyze-datasheet
+	url = git@github.com:SJTU-YONGFU-RESEARCH-GRP/research-analyze-datasheet.git
+	branch = main
